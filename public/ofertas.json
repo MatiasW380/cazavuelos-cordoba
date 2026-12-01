@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T08:26:29+00:00",
+ "actualizado": "2026-12-01T02:08:06+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -17,13 +17,13 @@
    "destino": "Buenos Aires",
    "region": "argentina",
    "tipo": "ida_vuelta",
-   "precio_actual": 65.0,
-   "fecha_salida": "2027-01-05",
-   "fecha_retorno": "2027-01-07",
+   "precio_actual": 49.0,
+   "fecha_salida": "2027-01-19",
+   "fecha_retorno": "2027-01-26",
    "aerolinea": "JetSMART",
    "escalas": 0,
-   "oferta": "normal",
-   "url": "https://www.aviasales.com/search/COR0501BUE07011?t=JA17991378601799142600000079CORAEP17993052001799310360000086AEPCOR_7f0bf6d080c28065242ceef1b7475085_5365&search_date=26112026&expected_price_uuid=01a21586-6361-8040-2eba-2c28edc7f005&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5sJObud3_LnQutmHbazSsg&expected_price_source=share&expected_price_currency=usd&expected_price=65&locale=es&currency=usd&marker=784835.web"
+   "oferta": "minimo",
+   "url": "https://www.aviasales.com/search/COR1901BUE26011?t=JA18003960001800400740000079CORAEP18009438001800948960000086AEPCOR_2bdfd021c898496c49ff02a21d379671_4048&search_date=30112026&expected_price_uuid=01a22bfd-7545-8040-a177-bc3ee6fe28b4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9JUHbhVBdmkZUTIYOtCMGw&expected_price_source=share&expected_price_currency=usd&expected_price=49&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Posadas",
@@ -62,6 +62,18 @@
    "url": "https://www.aviasales.com/search/COR2212JUJ1?t=Q417979543001797959700000090CORJUJ_0fe02a84e579ad0c73b146d9018004d0_8117&search_date=26112026&expected_price_uuid=01a219de-5f35-8040-af4b-b0225d25c3a9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JZMFtRTCdRGJhdKg9Xm8Ww&expected_price_source=share&expected_price_currency=usd&expected_price=99&locale=es&currency=usd&marker=784835.web"
   },
   {
+   "destino": "El Calafate",
+   "region": "argentina",
+   "tipo": "solo_ida",
+   "precio_actual": 107.0,
+   "fecha_salida": "2027-01-01",
+   "fecha_retorno": null,
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "oferta": "normal",
+   "url": "https://www.aviasales.com/search/COR0101FTE1?t=JA17988439801798962360001973CORAEPEZEFTE_a93ec297b616e101734088c9f33ca1df_8826&search_date=30112026&expected_price_uuid=01a22e02-ac97-8030-2ba9-a60825d57eaa&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eV0F-1eOG1PC79eMq6APkw&expected_price_source=share&expected_price_currency=usd&expected_price=107&locale=es&currency=usd&marker=784835.web"
+  },
+  {
    "destino": "Posadas",
    "region": "argentina",
    "tipo": "ida_vuelta",
@@ -82,8 +94,20 @@
    "fecha_retorno": null,
    "aerolinea": "Aerolíneas Argentinas",
    "escalas": 1,
-   "oferta": "minimo",
+   "oferta": "normal",
    "url": "https://www.aviasales.com/search/COR2412SCL1?t=AR17981319001798325400003225CORMDZSCL_6a1e94c0e62edd1a8dcd5166283568ec_9692&search_date=29112026&expected_price_uuid=01a22997-8f2a-8030-2acb-9738b59de06d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b0q0PCqeTHTrxWBllf0Izw&expected_price_source=share&expected_price_currency=usd&expected_price=118&locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "Iguazú",
+   "region": "argentina",
+   "tipo": "ida_vuelta",
+   "precio_actual": 120.0,
+   "fecha_salida": "2027-03-09",
+   "fecha_retorno": "2027-03-16",
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "oferta": "minimo",
+   "url": "https://www.aviasales.com/search/COR0903IGR16031?t=JA18045984601804634700000604CORAEPIGR18052351801805268360000553IGRAEPCOR_7a1d229d9be8a6a761afd32351e08d78_9847&search_date=30112026&expected_price_uuid=01a22ec2-33fb-8031-2080-0c73fca87599&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zs_uWFyqRFt0Rl17o9f9lA&expected_price_source=share&expected_price_currency=usd&expected_price=120&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Salta",
@@ -120,18 +144,6 @@
    "escalas": 1,
    "oferta": "normal",
    "url": "https://www.aviasales.com/search/COR0501SLA12011?t=JA17991932401799266200001216CORAEPSLA17997602401799828760001142SLAEZEAEPCOR_682675183b0ee2ebfb83a1b435b8f07b_10999&search_date=26112026&expected_price_uuid=01a21963-8375-8040-2bed-67358981afc9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sq4lQ0jlYBUJDBxB7AO91g&expected_price_source=share&expected_price_currency=usd&expected_price=134&locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "Iguazú",
-   "region": "argentina",
-   "tipo": "ida_vuelta",
-   "precio_actual": 137.0,
-   "fecha_salida": "2027-03-08",
-   "fecha_retorno": "2027-03-12",
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "oferta": "normal",
-   "url": "https://www.aviasales.com/search/COR0803IGR12031?t=JA18045432001804627680001408CORAEPEZEIGR18048640801804941360001288IGREZEAEPCOR_fef250b00aad3437f0f9cee40b85d7d0_11175&search_date=28112026&expected_price_uuid=01a22322-e209-8040-6737-475c2d6cfeda&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dz6NO4LArKBrtkWiiFJ5oQ&expected_price_source=share&expected_price_currency=usd&expected_price=137&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Mendoza",
@@ -206,18 +218,6 @@
    "url": "https://www.aviasales.com/search/COR2102RIO1?t=JA18032023201803213900000193CORGIG_6f3babc8d1318bc8e38e9c23ed394713_15292&search_date=29112026&expected_price_uuid=01a22509-72f7-8031-2808-1f3b0568fed8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m9Xitxla3AC5BV05_WtHNA&expected_price_source=share&expected_price_currency=usd&expected_price=187&locale=es&currency=usd&marker=784835.web"
   },
   {
-   "destino": "Esquel",
-   "region": "argentina",
-   "tipo": "solo_ida",
-   "precio_actual": 202.0,
-   "fecha_salida": "2026-12-12",
-   "fecha_retorno": null,
-   "aerolinea": "Aerolíneas Argentinas",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR1212EQS1?t=AR17970822001797162000001330CORAEPEZEEQS_2c0100800d9c0d7d3c33b214a5c96dcf_16680&search_date=30112026&expected_price_uuid=01a22a57-fea9-8040-2072-89b213108d24&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TmrGbCMO7Ib3_8uz2oVmUw&expected_price_source=share&expected_price_currency=usd&expected_price=202&locale=es&currency=usd&marker=784835.web"
-  },
-  {
    "destino": "Rosario",
    "region": "argentina",
    "tipo": "ida_vuelta",
@@ -228,18 +228,6 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR0512ROS08121?locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "El Calafate",
-   "region": "argentina",
-   "tipo": "solo_ida",
-   "precio_actual": 219.0,
-   "fecha_salida": "2027-01-01",
-   "fecha_retorno": null,
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR0101FTE1?t=JA17988439801798919520001259CORAEPFTE_67d18a6819bbec684c057744961d535b_18073&search_date=25112026&expected_price_uuid=01a21481-c303-8040-2f86-802eb806fd0b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ie1L7jpyqbe-IvQbD_rziw&expected_price_source=share&expected_price_currency=usd&expected_price=219&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "San Pablo",
@@ -290,18 +278,6 @@
    "url": "https://www.aviasales.com/search/COR0501FLN12011?locale=es&currency=usd&marker=784835.web"
   },
   {
-   "destino": "Trelew",
-   "region": "argentina",
-   "tipo": "solo_ida",
-   "precio_actual": 253.0,
-   "fecha_salida": "2026-12-02",
-   "fecha_retorno": null,
-   "aerolinea": "JetSMART",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR0212REL1?t=AR17962130401796281800001146CORAEPREL_18e5082a95e6b939a08d0293ba3b90f0_20811&search_date=29112026&expected_price_uuid=01a228b6-d641-8040-211e-e58e0518992c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dNyliCu6V3X-DGUwVnJQgg&expected_price_source=share&expected_price_currency=usd&expected_price=253&locale=es&currency=usd&marker=784835.web"
-  },
-  {
    "destino": "Santiago de Chile",
    "region": "sudamerica",
    "tipo": "ida_vuelta",
@@ -336,6 +312,18 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR1212EQS24121?t=AR17970822001797162000001330CORAEPEZEEQS17981166001798185600001150EQSAEPEZECOR_1f25a7d46cf19255c045c96eb0640178_26011&search_date=30112026&expected_price_uuid=01a22a5e-bd24-8040-25a9-28b5851c0993&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bsLwsafMHsvz6sNgLmIwfQ&expected_price_source=share&expected_price_currency=usd&expected_price=315&locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "Esquel",
+   "region": "argentina",
+   "tipo": "solo_ida",
+   "precio_actual": 318.0,
+   "fecha_salida": "2026-12-20",
+   "fecha_retorno": null,
+   "aerolinea": "Aerolíneas Argentinas",
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR2012EQS1?t=AR17977962001797859800001060COREZEAEPEQS_53bc62aa46b806318cb09b59872d4a17_26259&search_date=30112026&expected_price_uuid=01a22a63-d1f2-8040-a76e-f94efea08e17&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_x1EdJAkkYAv7V2yEnAcsw&expected_price_source=share&expected_price_currency=usd&expected_price=318&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Salvador",
@@ -386,18 +374,6 @@
    "url": "https://www.aviasales.com/search/COR0512REL08121?locale=es&currency=usd&marker=784835.web"
   },
   {
-   "destino": "San Pablo",
-   "region": "sudamerica",
-   "tipo": "ida_vuelta",
-   "precio_actual": 432.0,
-   "fecha_salida": "2026-12-24",
-   "fecha_retorno": "2026-12-31",
-   "aerolinea": "Aerolíneas Argentinas",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR2412SAO31121?t=TK17981400001798165800000430COREZEGRU17987448001798791600000780GRUEZECOR_b342bbf1209dafe36a7ee267541384e9_35391&search_date=23112026&expected_price_uuid=01a20a1d-da35-8040-a4e1-6bb793960f8b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EXWKnSMW46wxpSnPBc4k3w&expected_price_source=share&expected_price_currency=usd&expected_price=432&locale=es&currency=usd&marker=784835.web"
-  },
-  {
    "destino": "Cabo Frío",
    "region": "sudamerica",
    "tipo": "ida_vuelta",
@@ -413,13 +389,13 @@
    "destino": "Natal",
    "region": "sudamerica",
    "tipo": "ida_vuelta",
-   "precio_actual": 480.0,
+   "precio_actual": 479.0,
    "fecha_salida": "2027-04-06",
    "fecha_retorno": "2027-04-19",
-   "aerolinea": "LATAM",
+   "aerolinea": null,
    "escalas": 1,
    "oferta": null,
-   "url": "https://www.aviasales.com/search/COR0604NAT19041?t=LA18070323001807092900001010CORGRUNAT18081033001808135700000540NATGRUCOR_e89ad5bf20ab932b15a85b30f01c9be9_39355&search_date=25112026&expected_price_uuid=01a210cc-b9ff-8040-a4ed-7ce71df32904&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5i1y4-4NsBlDxpnDunwiKw&expected_price_source=share&expected_price_currency=usd&expected_price=480&locale=es&currency=usd&marker=784835.web"
+   "url": "https://www.aviasales.com/search/COR0604NAT19041?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "La Habana",
@@ -432,18 +408,6 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR1702HAV1?t=CM18028361401802887740000980CORPTYHAV_dd4fcbcfa9ee4fa1a9e916f2b3921f16_43284&search_date=29112026&expected_price_uuid=01a22682-605e-8040-a057-6bde7787269a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LWVJ_EqFGV3qLnIDfn4EoA&expected_price_source=share&expected_price_currency=usd&expected_price=526&locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "El Calafate",
-   "region": "argentina",
-   "tipo": "ida_vuelta",
-   "precio_actual": 538.0,
-   "fecha_salida": "2027-01-13",
-   "fecha_retorno": "2027-01-21",
-   "aerolinea": "Aerolíneas Argentinas",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR1301FTE21011?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Ushuaia",
@@ -506,6 +470,18 @@
    "url": "https://www.aviasales.com/search/COR1612PUJ05011?t=DM17973972001797420600000450CORPUJ17991719401799202600000451PUJCOR_e5862db4400332a4feffca151fa06afb_50320&search_date=26112026&expected_price_uuid=01a21839-2b01-8030-6931-85f804a5c1e6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UvV4mj0pzgUPoStrCn4rtQ&expected_price_source=share&expected_price_currency=usd&expected_price=612&locale=es&currency=usd&marker=784835.web"
   },
   {
+   "destino": "El Calafate",
+   "region": "argentina",
+   "tipo": "ida_vuelta",
+   "precio_actual": 653.0,
+   "fecha_salida": "2026-12-05",
+   "fecha_retorno": "2026-12-08",
+   "aerolinea": "Aerolíneas Argentinas",
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR0512FTE08121?locale=es&currency=usd&marker=784835.web"
+  },
+  {
    "destino": "Bogotá",
    "region": "sudamerica",
    "tipo": "ida_vuelta",
@@ -528,18 +504,6 @@
    "escalas": 0,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR3001PTY13021?locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "Aruba",
-   "region": "caribe",
-   "tipo": "ida_vuelta",
-   "precio_actual": 708.0,
-   "fecha_salida": "2026-11-30",
-   "fecha_retorno": "2026-12-07",
-   "aerolinea": "Avianca",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR3011AUA07121?t=CM17960244001796054400000560CORBOGAUA17966487601796689500000619AUAPTYCOR_c42c9b7ef983d9e0fa007200e319b095_58230&search_date=29112026&expected_price_uuid=01a22711-c467-8040-a077-b234bbb92d43&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d5puyIlplZwai7dxliEe9w&expected_price_source=share&expected_price_currency=usd&expected_price=708&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Río Grande",
@@ -569,10 +533,10 @@
    "destino": "San José",
    "region": "centroamerica",
    "tipo": "ida_vuelta",
-   "precio_actual": 769.0,
+   "precio_actual": 768.0,
    "fecha_salida": "2027-01-30",
    "fecha_retorno": "2027-02-13",
-   "aerolinea": "LATAM",
+   "aerolinea": null,
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR3001SJO13021?locale=es&currency=usd&marker=784835.web"
@@ -581,10 +545,10 @@
    "destino": "Fort Lauderdale",
    "region": "norteamerica",
    "tipo": "ida_vuelta",
-   "precio_actual": 776.0,
+   "precio_actual": 775.0,
    "fecha_salida": "2027-04-16",
    "fecha_retorno": "2027-05-03",
-   "aerolinea": "Avianca",
+   "aerolinea": null,
    "escalas": 1,
    "oferta": "normal",
    "url": "https://www.aviasales.com/search/COR1604FLL03051?locale=es&currency=usd&marker=784835.web"
@@ -605,10 +569,10 @@
    "destino": "Nueva York",
    "region": "norteamerica",
    "tipo": "ida_vuelta",
-   "precio_actual": 867.0,
+   "precio_actual": 866.0,
    "fecha_salida": "2027-05-25",
    "fecha_retorno": "2027-06-17",
-   "aerolinea": "Arajet",
+   "aerolinea": null,
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR2505NYC17061?locale=es&currency=usd&marker=784835.web"
@@ -626,40 +590,16 @@
    "url": "https://www.aviasales.com/search/COR1303MEX18031?t=AV18049236001804978500001095CORBOGMEX18053778001805437200000810MEXBOGCOR_743c84dd8a5c8fff8f3cc7eb06dde836_71663&search_date=27112026&expected_price_uuid=01a21a9f-b737-8040-2776-2d7958812825&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kSIhwUdSGHi6teeD6zm2dQ&expected_price_source=share&expected_price_currency=usd&expected_price=873&locale=es&currency=usd&marker=784835.web"
   },
   {
-   "destino": "San Salvador",
-   "region": "centroamerica",
-   "tipo": "ida_vuelta",
-   "precio_actual": 1141.0,
-   "fecha_salida": "2026-12-30",
-   "fecha_retorno": "2027-01-14",
-   "aerolinea": "Copa Airlines",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR3012SAL14011?t=CM17986122601798698600001619CORPTYSAL17999679001800059220001342SALPTYCOR_0f31ec72953f81cd484d70009ccb4f61_93292&search_date=23112026&expected_price_uuid=01a208a1-8f80-8040-2430-2d3c9ea50555&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xO-0Uxu5_bPY1LNR-pDm6A&expected_price_source=share&expected_price_currency=usd&expected_price=1141&locale=es&currency=usd&marker=784835.web"
-  },
-  {
    "destino": "Madrid",
    "region": "europa",
    "tipo": "ida_vuelta",
-   "precio_actual": 1191.0,
-   "fecha_salida": "2027-04-30",
-   "fecha_retorno": "2027-05-15",
+   "precio_actual": 888.0,
+   "fecha_salida": "2027-05-17",
+   "fecha_retorno": "2027-06-02",
    "aerolinea": "Avianca",
    "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR3004MAD15051?t=AV18090699001809162300001240CORBOGMAD18103686001810448400001630MADBOGCOR_8485c100478729562882373faadd8cbf_97880&search_date=27112026&expected_price_uuid=01a21d93-8c2e-8040-aaf2-841ed30b1191&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=uF8lisYZmGREr58Ed3FEBA&expected_price_source=share&expected_price_currency=usd&expected_price=1191&locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "Cancún",
-   "region": "caribe",
-   "tipo": "ida_vuelta",
-   "precio_actual": 1276.0,
-   "fecha_salida": "2027-01-03",
-   "fecha_retorno": "2027-01-10",
-   "aerolinea": "Arajet",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR0301CUN10011?t=LA17989470001798984020000737CORPUJCUN17995836001799664000001220CUNSCLCOR_13282cfab63c840bd8e902dc0d3a89a1_104537&search_date=23112026&expected_price_uuid=01a20a77-8408-8040-21b0-b830d8a1d661&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=njJXzdEbiqmeyozZ8A7qvg&expected_price_source=share&expected_price_currency=usd&expected_price=1276&locale=es&currency=usd&marker=784835.web"
+   "oferta": "minimo",
+   "url": "https://www.aviasales.com/search/COR1705MAD02061?t=AV18105387001810649100001540CORBOGMAD18119238001812003600001630MADBOGCOR_688711a427ab66aceb8d92ba37e25d66_73140&search_date=30112026&expected_price_uuid=01a22c7e-952b-8040-6562-d3210e4f5a30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vggpeiPJLiMSyQHuDeICwA&expected_price_source=share&expected_price_currency=usd&expected_price=888&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Puerto Plata",
@@ -684,18 +624,6 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR1812BCN18011?locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "Kingston",
-   "region": "caribe",
-   "tipo": "ida_vuelta",
-   "precio_actual": 1764.0,
-   "fecha_salida": "2027-01-03",
-   "fecha_retorno": "2027-01-10",
-   "aerolinea": "Copa Airlines",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR0301KIN10011?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "La Habana",
