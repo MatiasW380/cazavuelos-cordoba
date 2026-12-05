@@ -1,12 +1,12 @@
-Resultados crudos: 258 — únicos con ≤1 escala: 137
+Resultados crudos: 259 — únicos con ≤1 escala: 135
 
   RIO  Río de Janeiro           ida y vuelta  n=  7  min USD 324
-  MIA  Miami                    ida y vuelta  n=  7  min USD 574
-  MAD  Ciudad de Madrid         ida y vuelta  n=  7  min USD 888
   BUE  Buenos Aires             ida y vuelta  n=  6  min USD 49
   FLN  Florianópolis            ida y vuelta  n=  6  min USD 251
-  EQS  Esquel                   ida y vuelta  n=  4  min USD 315
+  MIA  Miami                    ida y vuelta  n=  6  min USD 574
+  MAD  Ciudad de Madrid         ida y vuelta  n=  6  min USD 888
   IGR  Puerto Iguazú            ida y vuelta  n=  4  min USD 120
+  EQS  Esquel                   ida y vuelta  n=  4  min USD 315
   MDQ  Mar del Plata            ida y vuelta  n=  3  min USD 149
   PUJ  Punta Cana               ida y vuelta  n=  3  min USD 625
   NQN  Neuquén                  ida y vuelta  n=  1  min USD 243
@@ -40,10 +40,10 @@ Resultados crudos: 258 — únicos con ≤1 escala: 137
   LIM  Lima                     solo ida      n=  8  min USD 243
   IGR  Puerto Iguazú            solo ida      n=  5  min USD 81
   SCL  Santiago de Chile        solo ida      n=  4  min USD 111
+  MAD  Ciudad de Madrid         solo ida      n=  4  min USD 678
   BRC  Bariloche                solo ida      n=  3  min USD 166
-  FTE  El Calafate              solo ida      n=  3  min USD 106
   HAV  La Habana                solo ida      n=  3  min USD 526
-  MAD  Ciudad de Madrid         solo ida      n=  3  min USD 678
+  FTE  El Calafate              solo ida      n=  2  min USD 106
   MVD  Montevideo               solo ida      n=  2  min USD 133
   FLN  Florianópolis            solo ida      n=  2  min USD 163
   RIO  Río de Janeiro           solo ida      n=  2  min USD 187
@@ -54,6 +54,4 @@ Resultados crudos: 258 — únicos con ≤1 escala: 137
   EQS  Esquel                   solo ida      n=  1  min USD 368
   IBZ  Ibiza                    solo ida      n=  1  min USD 826
 
-Rutas nuevas: COR-IGU
-
-Listo: 15 requests, 0 errores — 137 precios nuevos guardados
+Listo: 15 requests, 0 errores — 4 precios nuevos guardados
