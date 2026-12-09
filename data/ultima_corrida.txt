@@ -1,46 +1,41 @@
-Resultados crudos: 194 — únicos con ≤1 escala: 95
+Resultados crudos: 180 — únicos con ≤1 escala: 93
 
-  RIO  Río de Janeiro           ida y vuelta  n=  6  min USD 364
+  RIO  Río de Janeiro           ida y vuelta  n=  6  min USD 363
+  PUJ  Punta Cana               ida y vuelta  n=  4  min USD 621
   FLN  Florianópolis            ida y vuelta  n=  4  min USD 331
-  PUJ  Punta Cana               ida y vuelta  n=  4  min USD 623
-  MIA  Miami                    ida y vuelta  n=  4  min USD 653
-  BUE  Buenos Aires             ida y vuelta  n=  3  min USD 121
-  BRC  Bariloche                ida y vuelta  n=  3  min USD 364
-  SAO  São Paulo                ida y vuelta  n=  3  min USD 424
+  BRC  Bariloche                ida y vuelta  n=  3  min USD 363
+  SAO  São Paulo                ida y vuelta  n=  3  min USD 422
+  MAD  Ciudad de Madrid         ida y vuelta  n=  3  min USD 964
+  BUE  Buenos Aires             ida y vuelta  n=  2  min USD 120
+  MIA  Miami                    ida y vuelta  n=  2  min USD 684
   FTE  El Calafate              ida y vuelta  n=  2  min USD 214
   IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 238
-  USH  Ushuaia                  ida y vuelta  n=  1  min USD 365
-  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 390
-  NQN  Neuquén                  ida y vuelta  n=  1  min USD 488
-  EQS  Esquel                   ida y vuelta  n=  1  min USD 589
-  PTY  Ciudad de Panamá         ida y vuelta  n=  1  min USD 918
-  CUN  Cancún                   ida y vuelta  n=  1  min USD 1,021
+  USH  Ushuaia                  ida y vuelta  n=  1  min USD 364
+  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 389
+  EQS  Esquel                   ida y vuelta  n=  1  min USD 587
+  PTY  Ciudad de Panamá         ida y vuelta  n=  1  min USD 916
+  CUN  Cancún                   ida y vuelta  n=  1  min USD 1,019
   MDZ  Mendoza                  ida y vuelta  n=  1  min USD 244
   MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 215
-  BHI  Bahía Blanca             ida y vuelta  n=  1  min USD 252
-  SLA  Salta                    ida y vuelta  n=  1  min USD 145
-  MAD  Ciudad de Madrid         ida y vuelta  n=  1  min USD 1,071
-  SCL  Santiago de Chile        ida y vuelta  n=  1  min USD 296
-  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 773
+  SLA  Salta                    ida y vuelta  n=  1  min USD 144
+  AUA  Oranjestad               ida y vuelta  n=  1  min USD 664
+  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 772
+  LIS  Lisboa                   ida y vuelta  n=  1  min USD 1,236
   IBZ  Ibiza                    ida y vuelta  n=  1  min USD 2,109
-  BUE  Buenos Aires             solo ida      n= 12  min USD 38
+  BUE  Buenos Aires             solo ida      n= 13  min USD 38
   USH  Ushuaia                  solo ida      n=  9  min USD 143
-  MAD  Ciudad de Madrid         solo ida      n=  8  min USD 645
+  MAD  Ciudad de Madrid         solo ida      n=  8  min USD 668
   IGR  Puerto Iguazú            solo ida      n=  5  min USD 82
   SCL  Santiago de Chile        solo ida      n=  3  min USD 127
-  JUJ  Jujuy                    solo ida      n=  2  min USD 67
+  RIO  Río de Janeiro           solo ida      n=  3  min USD 232
   SAO  São Paulo                solo ida      n=  2  min USD 282
+  JUJ  Jujuy                    solo ida      n=  1  min USD 67
+  CPC  San Martin DeLos Andes   solo ida      n=  1  min USD 104
   SLA  Salta                    solo ida      n=  1  min USD 191
-  EQS  Esquel                   solo ida      n=  1  min USD 368
-  IRJ  La Rioja                 solo ida      n=  1  min USD 453
   MDZ  Mendoza                  solo ida      n=  1  min USD 98
   ASU  Asunción                 solo ida      n=  1  min USD 149
   LIM  Lima                     solo ida      n=  1  min USD 294
   PUJ  Punta Cana               solo ida      n=  1  min USD 448
   MDQ  Mar del Plata            solo ida      n=  1  min USD 98
-  FLN  Florianópolis            solo ida      n=  1  min USD 163
-  RIO  Río de Janeiro           solo ida      n=  1  min USD 275
 
-Rutas nuevas: COR-IRJ-IDA
-
-Listo: 15 requests, 0 errores — 9 precios nuevos guardados
+Listo: 15 requests, 0 errores — 93 precios nuevos guardados
