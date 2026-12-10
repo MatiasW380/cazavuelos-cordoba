@@ -1,41 +1,39 @@
-Resultados crudos: 180 — únicos con ≤1 escala: 93
+Resultados crudos: 195 — únicos con ≤1 escala: 102
 
-  RIO  Río de Janeiro           ida y vuelta  n=  6  min USD 363
-  PUJ  Punta Cana               ida y vuelta  n=  4  min USD 621
-  FLN  Florianópolis            ida y vuelta  n=  4  min USD 331
-  BRC  Bariloche                ida y vuelta  n=  3  min USD 363
-  SAO  São Paulo                ida y vuelta  n=  3  min USD 422
-  MAD  Ciudad de Madrid         ida y vuelta  n=  3  min USD 964
+  MAD  Ciudad de Madrid         ida y vuelta  n= 11  min USD 961
+  FLN  Florianópolis            ida y vuelta  n=  6  min USD 330
+  RIO  Río de Janeiro           ida y vuelta  n=  4  min USD 362
+  BRC  Bariloche                ida y vuelta  n=  3  min USD 362
+  PUJ  Punta Cana               ida y vuelta  n=  3  min USD 735
+  SAO  São Paulo                ida y vuelta  n=  3  min USD 421
   BUE  Buenos Aires             ida y vuelta  n=  2  min USD 120
-  MIA  Miami                    ida y vuelta  n=  2  min USD 684
-  FTE  El Calafate              ida y vuelta  n=  2  min USD 214
-  IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 238
-  USH  Ushuaia                  ida y vuelta  n=  1  min USD 364
-  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 389
-  EQS  Esquel                   ida y vuelta  n=  1  min USD 587
-  PTY  Ciudad de Panamá         ida y vuelta  n=  1  min USD 916
-  CUN  Cancún                   ida y vuelta  n=  1  min USD 1,019
-  MDZ  Mendoza                  ida y vuelta  n=  1  min USD 244
-  MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 215
+  USH  Ushuaia                  ida y vuelta  n=  2  min USD 363
+  MIA  Miami                    ida y vuelta  n=  2  min USD 682
+  FTE  El Calafate              ida y vuelta  n=  2  min USD 213
+  IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 237
+  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 388
+  PTY  Ciudad de Panamá         ida y vuelta  n=  1  min USD 914
+  CUN  Cancún                   ida y vuelta  n=  1  min USD 1,016
+  MDZ  Mendoza                  ida y vuelta  n=  1  min USD 243
+  MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 214
   SLA  Salta                    ida y vuelta  n=  1  min USD 144
-  AUA  Oranjestad               ida y vuelta  n=  1  min USD 664
+  AUA  Oranjestad               ida y vuelta  n=  1  min USD 662
   FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 772
-  LIS  Lisboa                   ida y vuelta  n=  1  min USD 1,236
+  LIS  Lisboa                   ida y vuelta  n=  1  min USD 1,233
   IBZ  Ibiza                    ida y vuelta  n=  1  min USD 2,109
-  BUE  Buenos Aires             solo ida      n= 13  min USD 38
-  USH  Ushuaia                  solo ida      n=  9  min USD 143
-  MAD  Ciudad de Madrid         solo ida      n=  8  min USD 668
+  BUE  Buenos Aires             solo ida      n= 12  min USD 38
+  USH  Ushuaia                  solo ida      n= 12  min USD 133
+  MAD  Ciudad de Madrid         solo ida      n=  8  min USD 673
   IGR  Puerto Iguazú            solo ida      n=  5  min USD 82
+  RIO  Río de Janeiro           solo ida      n=  4  min USD 209
   SCL  Santiago de Chile        solo ida      n=  3  min USD 127
-  RIO  Río de Janeiro           solo ida      n=  3  min USD 232
-  SAO  São Paulo                solo ida      n=  2  min USD 282
+  MDQ  Mar del Plata            solo ida      n=  2  min USD 93
   JUJ  Jujuy                    solo ida      n=  1  min USD 67
   CPC  San Martin DeLos Andes   solo ida      n=  1  min USD 104
   SLA  Salta                    solo ida      n=  1  min USD 191
   MDZ  Mendoza                  solo ida      n=  1  min USD 98
   ASU  Asunción                 solo ida      n=  1  min USD 149
   LIM  Lima                     solo ida      n=  1  min USD 294
-  PUJ  Punta Cana               solo ida      n=  1  min USD 448
-  MDQ  Mar del Plata            solo ida      n=  1  min USD 98
+  SAO  São Paulo                solo ida      n=  1  min USD 285
 
-Listo: 15 requests, 0 errores — 93 precios nuevos guardados
+Listo: 15 requests, 0 errores — 102 precios nuevos guardados
