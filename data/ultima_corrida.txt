@@ -1,38 +1,40 @@
-Resultados crudos: 189 — únicos con ≤1 escala: 96
+Resultados crudos: 194 — únicos con ≤1 escala: 100
 
-  MAD  Ciudad de Madrid         ida y vuelta  n= 15  min USD 863
-  FLN  Florianópolis            ida y vuelta  n=  5  min USD 334
-  SAO  São Paulo                ida y vuelta  n=  4  min USD 423
-  BRC  Bariloche                ida y vuelta  n=  3  min USD 364
-  RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 364
-  PUJ  Punta Cana               ida y vuelta  n=  3  min USD 739
-  USH  Ushuaia                  ida y vuelta  n=  2  min USD 365
-  SLA  Salta                    ida y vuelta  n=  2  min USD 145
-  CUN  Cancún                   ida y vuelta  n=  2  min USD 676
-  MIA  Miami                    ida y vuelta  n=  2  min USD 686
-  AUA  Oranjestad               ida y vuelta  n=  2  min USD 666
-  FTE  El Calafate              ida y vuelta  n=  2  min USD 214
-  BUE  Buenos Aires             ida y vuelta  n=  1  min USD 121
-  IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 238
-  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 390
-  PTY  Ciudad de Panamá         ida y vuelta  n=  1  min USD 918
-  MDZ  Mendoza                  ida y vuelta  n=  1  min USD 244
+  MAD  Ciudad de Madrid         ida y vuelta  n= 14  min USD 866
+  FLN  Florianópolis            ida y vuelta  n=  5  min USD 335
+  SLA  Salta                    ida y vuelta  n=  4  min USD 145
+  SAO  São Paulo                ida y vuelta  n=  4  min USD 424
+  RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 405
+  BRC  Bariloche                ida y vuelta  n=  3  min USD 419
+  USH  Ushuaia                  ida y vuelta  n=  2  min USD 524
+  CUN  Cancún                   ida y vuelta  n=  2  min USD 678
+  PUJ  Punta Cana               ida y vuelta  n=  2  min USD 785
+  MIA  Miami                    ida y vuelta  n=  2  min USD 688
+  AUA  Oranjestad               ida y vuelta  n=  2  min USD 668
+  FTE  El Calafate              ida y vuelta  n=  2  min USD 215
+  IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 239
+  BUE  Buenos Aires             ida y vuelta  n=  1  min USD 301
+  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 391
+  PTY  Ciudad de Panamá         ida y vuelta  n=  1  min USD 921
+  MDZ  Mendoza                  ida y vuelta  n=  1  min USD 245
   MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 209
   FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 776
-  LIS  Lisboa                   ida y vuelta  n=  1  min USD 1,239
+  MIL  Milán                    ida y vuelta  n=  1  min USD 1,194
+  LIS  Lisboa                   ida y vuelta  n=  1  min USD 1,243
   BUE  Buenos Aires             solo ida      n= 11  min USD 43
   MAD  Ciudad de Madrid         solo ida      n=  8  min USD 673
-  IGR  Puerto Iguazú            solo ida      n=  5  min USD 82
-  USH  Ushuaia                  solo ida      n=  5  min USD 133
+  IGR  Puerto Iguazú            solo ida      n=  6  min USD 82
+  USH  Ushuaia                  solo ida      n=  6  min USD 133
   RIO  Río de Janeiro           solo ida      n=  4  min USD 209
   SCL  Santiago de Chile        solo ida      n=  3  min USD 127
   MDQ  Mar del Plata            solo ida      n=  2  min USD 93
-  JUJ  Jujuy                    solo ida      n=  1  min USD 67
+  ROS  Rosario                  solo ida      n=  1  min USD 162
+  FMA  Formosa                  solo ida      n=  1  min USD 273
   MDZ  Mendoza                  solo ida      n=  1  min USD 98
   ASU  Asunción                 solo ida      n=  1  min USD 149
   LIM  Lima                     solo ida      n=  1  min USD 294
   CLO  Cali                     solo ida      n=  1  min USD 408
 
-Rutas nuevas: COR-CLO-IDA
+Rutas nuevas: COR-FMA-IDA
 
-Listo: 15 requests, 0 errores — 11 precios nuevos guardados
+Listo: 15 requests, 0 errores — 100 precios nuevos guardados
