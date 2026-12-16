@@ -1,41 +1,39 @@
-Resultados crudos: 183 — únicos con ≤1 escala: 98
+Resultados crudos: 177 — únicos con ≤1 escala: 96
 
-  MAD  Ciudad de Madrid         ida y vuelta  n= 15  min USD 866
-  FLN  Florianópolis            ida y vuelta  n=  8  min USD 339
-  USH  Ushuaia                  ida y vuelta  n=  3  min USD 284
-  BUE  Buenos Aires             ida y vuelta  n=  2  min USD 81
-  SAO  São Paulo                ida y vuelta  n=  2  min USD 431
-  RIO  Río de Janeiro           ida y vuelta  n=  2  min USD 361
+  MAD  Ciudad de Madrid         ida y vuelta  n= 15  min USD 863
+  FLN  Florianópolis            ida y vuelta  n=  9  min USD 338
+  BUE  Buenos Aires             ida y vuelta  n=  3  min USD 81
+  USH  Ushuaia                  ida y vuelta  n=  3  min USD 283
+  RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 335
+  SAO  São Paulo                ida y vuelta  n=  2  min USD 430
+  IGR  Puerto Iguazú            ida y vuelta  n=  2  min USD 146
   REC  Recife                   ida y vuelta  n=  2  min USD 511
-  CUN  Cancún                   ida y vuelta  n=  2  min USD 678
-  MIA  Miami                    ida y vuelta  n=  2  min USD 688
-  AUA  Oranjestad               ida y vuelta  n=  2  min USD 668
-  SLA  Salta                    ida y vuelta  n=  1  min USD 475
-  BRC  Bariloche                ida y vuelta  n=  1  min USD 423
+  CUN  Cancún                   ida y vuelta  n=  2  min USD 676
+  MIA  Miami                    ida y vuelta  n=  2  min USD 686
+  AUA  Oranjestad               ida y vuelta  n=  2  min USD 799
+  SLA  Salta                    ida y vuelta  n=  1  min USD 474
+  BRC  Bariloche                ida y vuelta  n=  1  min USD 422
   MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 209
-  NQN  Neuquén                  ida y vuelta  n=  1  min USD 238
-  BCN  Barcelona                ida y vuelta  n=  1  min USD 1,295
-  IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 146
-  CTG  Cartagena de Indias      ida y vuelta  n=  1  min USD 596
-  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 776
-  MIL  Milán                    ida y vuelta  n=  1  min USD 1,194
-  LIS  Lisboa                   ida y vuelta  n=  1  min USD 1,243
+  NQN  Neuquén                  ida y vuelta  n=  1  min USD 237
+  BCN  Barcelona                ida y vuelta  n=  1  min USD 1,291
+  CTG  Cartagena de Indias      ida y vuelta  n=  1  min USD 595
+  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 774
+  MIL  Milán                    ida y vuelta  n=  1  min USD 1,190
   BSB  Brasilia                 ida y vuelta  n=  1  min USD 636
-  BUE  Buenos Aires             solo ida      n= 12  min USD 32
+  BUE  Buenos Aires             solo ida      n=  9  min USD 32
   USH  Ushuaia                  solo ida      n=  5  min USD 133
   RIO  Río de Janeiro           solo ida      n=  5  min USD 209
-  ASU  Asunción                 solo ida      n=  4  min USD 120
-  FLN  Florianópolis            solo ida      n=  4  min USD 249
-  MAD  Ciudad de Madrid         solo ida      n=  4  min USD 673
+  FLN  Florianópolis            solo ida      n=  5  min USD 222
   PAR  París                    solo ida      n=  4  min USD 764
   MVD  Montevideo               solo ida      n=  3  min USD 151
+  MAD  Ciudad de Madrid         solo ida      n=  3  min USD 673
   IGR  Puerto Iguazú            solo ida      n=  1  min USD 118
   FMA  Formosa                  solo ida      n=  1  min USD 273
   MEC  Manta                    solo ida      n=  1  min USD 615
+  ASU  Asunción                 solo ida      n=  1  min USD 145
+  RGA  Río Grande               solo ida      n=  1  min USD 163
   CLO  Cali                     solo ida      n=  1  min USD 408
+  PUJ  Punta Cana               solo ida      n=  1  min USD 436
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
-  SCL  Santiago de Chile        solo ida      n=  1  min USD 127
 
-Rutas nuevas: COR-MEC-IDA
-
-Listo: 15 requests, 0 errores — 98 precios nuevos guardados
+Listo: 15 requests, 0 errores — 96 precios nuevos guardados
