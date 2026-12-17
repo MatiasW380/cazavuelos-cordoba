@@ -1,4 +1,4 @@
-Resultados crudos: 163 — únicos con ≤1 escala: 85
+Resultados crudos: 161 — únicos con ≤1 escala: 86
 
   FLN  Florianópolis            ida y vuelta  n=  8  min USD 415
   MAD  Ciudad de Madrid         ida y vuelta  n=  6  min USD 866
@@ -22,7 +22,7 @@ Resultados crudos: 163 — únicos con ≤1 escala: 85
   MIL  Milán                    ida y vuelta  n=  1  min USD 1,194
   BSB  Brasilia                 ida y vuelta  n=  1  min USD 636
   BUE  Buenos Aires             solo ida      n= 14  min USD 32
-  FLN  Florianópolis            solo ida      n=  6  min USD 216
+  FLN  Florianópolis            solo ida      n=  7  min USD 216
   PAR  París                    solo ida      n=  5  min USD 764
   RIO  Río de Janeiro           solo ida      n=  3  min USD 227
   MVD  Montevideo               solo ida      n=  2  min USD 160
@@ -34,6 +34,4 @@ Resultados crudos: 163 — únicos con ≤1 escala: 85
   MDZ  Mendoza                  solo ida      n=  1  min USD 88
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 592
 
-Rutas nuevas: COR-MAR
-
-Listo: 15 requests, 0 errores — 85 precios nuevos guardados
+Listo: 15 requests, 0 errores — 1 precios nuevos guardados

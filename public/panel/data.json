@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-17T05:54:34+00:00",
+ "generado": "2026-12-17T13:08:47+00:00",
  "estado": {
-  "ultima_corrida": "2026-12-17T05:54:34+00:00",
+  "ultima_corrida": "2026-12-17T13:08:46+00:00",
   "requests": 15,
   "errores": 0,
   "rutas_activas": 133,
   "rutas_con_datos": 131,
-  "precios_en_historial": 8392
+  "precios_en_historial": 8393
  },
  "rutas": [
   {
@@ -2785,7 +2785,7 @@
    "region": "sudamerica",
    "tipo": "solo_ida",
    "activa": true,
-   "registros_90d": 206,
+   "registros_90d": 207,
    "precio_actual": 216.0,
    "aerolinea": "JetSMART",
    "escalas": 0,
@@ -2793,14 +2793,14 @@
    "fecha_retorno": null,
    "url": "https://www.aviasales.com/search/COR1702FLN1?t=JA18028780801802887500000157CORFLN_974df2550c96df6353973009f5d342cd_18101&search_date=16122026&expected_price_uuid=01a27f59-c03a-8030-288c-74f199be7c8d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWeg7Ki5cA0U5yatcplA6g&expected_price_source=share&expected_price_currency=usd&expected_price=216&locale=es&currency=usd&marker=784835.panel",
    "url_web": "https://www.aviasales.com/search/COR1702FLN1?t=JA18028780801802887500000157CORFLN_974df2550c96df6353973009f5d342cd_18101&search_date=16122026&expected_price_uuid=01a27f59-c03a-8030-288c-74f199be7c8d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWeg7Ki5cA0U5yatcplA6g&expected_price_source=share&expected_price_currency=usd&expected_price=216&locale=es&currency=usd&marker=784835.web",
-   "promedio_90d": 208.87,
+   "promedio_90d": 209.19,
    "minimo_90d": 152.0,
    "promedio_previo": 207.78,
    "registros_previos": 200,
    "descuento_pct": -4.0,
    "oferta": null,
    "url_x": "https://www.aviasales.com/search/COR1702FLN1?t=JA18028780801802887500000157CORFLN_974df2550c96df6353973009f5d342cd_18101&search_date=16122026&expected_price_uuid=01a27f59-c03a-8030-288c-74f199be7c8d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWeg7Ki5cA0U5yatcplA6g&expected_price_source=share&expected_price_currency=usd&expected_price=216&locale=es&currency=usd&marker=784835.x",
-   "ultima_actualizacion": "2026-12-17T05:54:26+00:00",
+   "ultima_actualizacion": "2026-12-17T13:08:37+00:00",
    "texto_x": "✈️ Córdoba → Florianópolis\n💵 USD 216 solo ida · JetSMART, directo\n🗓️ Salida 17 feb\n\nhttps://www.aviasales.com/search/COR1702FLN1?t=JA18028780801802887500000157CORFLN_974df2550c96df6353973009f5d342cd_18101&search_date=16122026&expected_price_uuid=01a27f59-c03a-8030-288c-74f199be7c8d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWeg7Ki5cA0U5yatcplA6g&expected_price_source=share&expected_price_currency=usd&expected_price=216&locale=es&currency=usd&marker=784835.x\n\n#VuelosBaratos #Córdoba #Florianopolis",
    "texto_instagram": "✈️ Córdoba → Florianópolis por USD 216 solo ida\n\n🗓️ Salida el 17 de febrero\n🛫 JetSMART, directo\n\nLos precios de los pasajes cambian rápido: confirmalo antes de comprar.\n🔗 Link en la bio → cazavuelos-cordoba.vercel.app\n\n#VuelosBaratos #VuelosDesdeCordoba #CordobaVuela #OfertasDeVuelos #ViajesDesdeCordoba #Florianopolis"
   },
