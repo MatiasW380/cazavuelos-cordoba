@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:08:46+00:00",
+ "actualizado": "2026-12-17T22:07:22+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -98,6 +98,18 @@
    "url": "https://www.aviasales.com/search/COR3112USH1?t=AR17987193001798788600001155CORAEPUSH_d8d91b537d07a140cebd277623889778_14669&search_date=10122026&expected_price_uuid=01a2621a-9d70-8030-2082-deb5124ab1fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-vkRevKQusZWQVo5YTAyag&expected_price_source=share&expected_price_currency=usd&expected_price=178&locale=es&currency=usd&marker=784835.web"
   },
   {
+   "destino": "Río de Janeiro",
+   "region": "sudamerica",
+   "tipo": "solo_ida",
+   "precio_actual": 212.0,
+   "fecha_salida": "2027-01-24",
+   "fecha_retorno": null,
+   "aerolinea": "JetSMART",
+   "escalas": 0,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR2401RIO1?t=JA18008119201800823500000193CORGIG_70a24bca64a0396dbdb006a19993be79_17676&search_date=17122026&expected_price_uuid=01a28602-f70b-8040-69d4-081045bddda1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HJYs1PdTR9oXnKA2n6yXjw&expected_price_source=share&expected_price_currency=usd&expected_price=212&locale=es&currency=usd&marker=784835.web"
+  },
+  {
    "destino": "Florianópolis",
    "region": "sudamerica",
    "tipo": "solo_ida",
@@ -108,18 +120,6 @@
    "escalas": 0,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR1702FLN1?t=JA18028780801802887500000157CORFLN_974df2550c96df6353973009f5d342cd_18101&search_date=16122026&expected_price_uuid=01a27f59-c03a-8030-288c-74f199be7c8d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fWeg7Ki5cA0U5yatcplA6g&expected_price_source=share&expected_price_currency=usd&expected_price=216&locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "Río de Janeiro",
-   "region": "sudamerica",
-   "tipo": "solo_ida",
-   "precio_actual": 227.0,
-   "fecha_salida": "2027-02-06",
-   "fecha_retorno": null,
-   "aerolinea": "JetSMART",
-   "escalas": 0,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR0602RIO1?t=JA18019399201801951500000193CORGIG_5d47ad27540b17ebec55d6cd02ce93cf_18867&search_date=15122026&expected_price_uuid=01a27bca-21b3-8030-ef37-d145cc39110f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=INiph3US6m6SH7Ap7R8u6A&expected_price_source=share&expected_price_currency=usd&expected_price=227&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Neuquén",
