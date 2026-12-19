@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T05:15:29+00:00",
+ "actualizado": "2026-12-19T12:12:14+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -281,13 +281,13 @@
    "destino": "Florianópolis",
    "region": "sudamerica",
    "tipo": "ida_vuelta",
-   "precio_actual": 344.0,
-   "fecha_salida": "2027-02-22",
-   "fecha_retorno": "2027-03-01",
+   "precio_actual": 340.0,
+   "fecha_salida": "2027-05-01",
+   "fecha_retorno": "2027-05-04",
    "aerolinea": null,
-   "escalas": 0,
+   "escalas": 1,
    "oferta": null,
-   "url": "https://www.aviasales.com/search/COR2202FLN01031?locale=es&currency=usd&marker=784835.web"
+   "url": "https://www.aviasales.com/search/COR0105FLN04051?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Bariloche",

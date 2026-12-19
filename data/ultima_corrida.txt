@@ -1,6 +1,6 @@
-Resultados crudos: 214 — únicos con ≤1 escala: 113
+Resultados crudos: 213 — únicos con ≤1 escala: 112
 
-  FLN  Florianópolis            ida y vuelta  n= 10  min USD 344
+  FLN  Florianópolis            ida y vuelta  n=  9  min USD 340
   BUE  Buenos Aires             ida y vuelta  n=  7  min USD 77
   IGR  Puerto Iguazú            ida y vuelta  n=  6  min USD 146
   RIO  Río de Janeiro           ida y vuelta  n=  4  min USD 335
@@ -45,6 +45,4 @@ Resultados crudos: 214 — únicos con ≤1 escala: 113
   MDZ  Mendoza                  solo ida      n=  1  min USD 88
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 592
 
-Rutas nuevas: COR-POA, COR-ODB
-
-Listo: 15 requests, 0 errores — 113 precios nuevos guardados
+Listo: 15 requests, 0 errores — 0 precios nuevos guardados
