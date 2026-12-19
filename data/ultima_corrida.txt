@@ -1,46 +1,50 @@
-Resultados crudos: 202 — únicos con ≤1 escala: 102
+Resultados crudos: 214 — únicos con ≤1 escala: 113
 
-  FLN  Florianópolis            ida y vuelta  n= 10  min USD 342
-  BUE  Buenos Aires             ida y vuelta  n=  7  min USD 76
-  IGR  Puerto Iguazú            ida y vuelta  n=  5  min USD 145
-  SLA  Salta                    ida y vuelta  n=  3  min USD 221
-  JUJ  Jujuy                    ida y vuelta  n=  3  min USD 192
-  RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 333
-  MDZ  Mendoza                  ida y vuelta  n=  2  min USD 166
-  USH  Ushuaia                  ida y vuelta  n=  2  min USD 281
-  SCL  Santiago de Chile        ida y vuelta  n=  2  min USD 233
-  BRC  Bariloche                ida y vuelta  n=  2  min USD 361
-  PTY  Ciudad de Panamá         ida y vuelta  n=  2  min USD 568
+  FLN  Florianópolis            ida y vuelta  n= 10  min USD 344
+  BUE  Buenos Aires             ida y vuelta  n=  7  min USD 77
+  IGR  Puerto Iguazú            ida y vuelta  n=  6  min USD 146
+  RIO  Río de Janeiro           ida y vuelta  n=  4  min USD 335
+  SLA  Salta                    ida y vuelta  n=  3  min USD 222
+  JUJ  Jujuy                    ida y vuelta  n=  3  min USD 193
+  SCL  Santiago de Chile        ida y vuelta  n=  3  min USD 208
+  MDZ  Mendoza                  ida y vuelta  n=  2  min USD 167
+  MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 207
+  USH  Ushuaia                  ida y vuelta  n=  2  min USD 283
+  BRC  Bariloche                ida y vuelta  n=  2  min USD 363
+  LIM  Lima                     ida y vuelta  n=  2  min USD 533
+  PTY  Ciudad de Panamá         ida y vuelta  n=  2  min USD 572
   REC  Recife                   ida y vuelta  n=  2  min USD 511
-  MIA  Miami                    ida y vuelta  n=  2  min USD 729
-  MAD  Ciudad de Madrid         ida y vuelta  n=  2  min USD 1,046
-  SAO  São Paulo                ida y vuelta  n=  1  min USD 467
-  LIM  Lima                     ida y vuelta  n=  1  min USD 569
-  NQN  Neuquén                  ida y vuelta  n=  1  min USD 236
-  BCN  Barcelona                ida y vuelta  n=  1  min USD 1,282
-  PUJ  Punta Cana               ida y vuelta  n=  1  min USD 580
-  CTG  Cartagena de Indias      ida y vuelta  n=  1  min USD 591
-  CUN  Cancún                   ida y vuelta  n=  1  min USD 772
-  MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 206
-  PDP  Punta del Este           ida y vuelta  n=  1  min USD 318
-  REL  Trelew                   ida y vuelta  n=  1  min USD 438
-  MVD  Montevideo               ida y vuelta  n=  1  min USD 447
-  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 799
-  AUA  Oranjestad               ida y vuelta  n=  1  min USD 882
+  MIA  Miami                    ida y vuelta  n=  2  min USD 734
+  MAD  Ciudad de Madrid         ida y vuelta  n=  2  min USD 878
+  SAO  São Paulo                ida y vuelta  n=  1  min USD 470
+  NQN  Neuquén                  ida y vuelta  n=  1  min USD 237
+  POA  Puerto Alegre            ida y vuelta  n=  1  min USD 407
+  BCN  Barcelona                ida y vuelta  n=  1  min USD 1,295
+  PUJ  Punta Cana               ida y vuelta  n=  1  min USD 584
+  CTG  Cartagena de Indias      ida y vuelta  n=  1  min USD 594
+  CUN  Cancún                   ida y vuelta  n=  1  min USD 777
+  PDP  Punta del Este           ida y vuelta  n=  1  min USD 320
+  REL  Trelew                   ida y vuelta  n=  1  min USD 440
+  MVD  Montevideo               ida y vuelta  n=  1  min USD 450
+  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 804
+  AUA  Oranjestad               ida y vuelta  n=  1  min USD 887
   BSB  Brasilia                 ida y vuelta  n=  1  min USD 636
-  BUE  Buenos Aires             solo ida      n= 14  min USD 36
-  FLN  Florianópolis            solo ida      n=  6  min USD 212
+  ODB  Córdoba                  ida y vuelta  n=  1  min USD 2,475
+  BUE  Buenos Aires             solo ida      n= 14  min USD 35
+  RIO  Río de Janeiro           solo ida      n=  6  min USD 199
+  FLN  Florianópolis            solo ida      n=  5  min USD 213
   PAR  París                    solo ida      n=  5  min USD 764
-  RIO  Río de Janeiro           solo ida      n=  4  min USD 221
-  SCL  Santiago de Chile        solo ida      n=  2  min USD 115
+  LIM  Lima                     solo ida      n=  3  min USD 235
+  SCL  Santiago de Chile        solo ida      n=  2  min USD 116
   MVD  Montevideo               solo ida      n=  2  min USD 160
-  USH  Ushuaia                  solo ida      n=  1  min USD 214
-  MIA  Miami                    solo ida      n=  1  min USD 456
-  MEC  Manta                    solo ida      n=  1  min USD 615
-  RGA  Río Grande               solo ida      n=  1  min USD 163
+  RGA  Río Grande               solo ida      n=  2  min USD 157
+  ROS  Rosario                  solo ida      n=  1  min USD 98
+  USH  Ushuaia                  solo ida      n=  1  min USD 113
+  MDQ  Mar del Plata            solo ida      n=  1  min USD 182
   PMC  Puerto Montt             solo ida      n=  1  min USD 256
-  LIM  Lima                     solo ida      n=  1  min USD 351
   MDZ  Mendoza                  solo ida      n=  1  min USD 88
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 592
 
-Listo: 15 requests, 0 errores — 18 precios nuevos guardados
+Rutas nuevas: COR-POA, COR-ODB
+
+Listo: 15 requests, 0 errores — 113 precios nuevos guardados
