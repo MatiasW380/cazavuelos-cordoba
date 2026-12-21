@@ -1,47 +1,46 @@
-Resultados crudos: 189 — únicos con ≤1 escala: 106
+Resultados crudos: 184 — únicos con ≤1 escala: 102
 
   BUE  Buenos Aires             ida y vuelta  n= 10  min USD 75
   FLN  Florianópolis            ida y vuelta  n=  9  min USD 341
   RIO  Río de Janeiro           ida y vuelta  n=  5  min USD 334
-  IGR  Puerto Iguazú            ida y vuelta  n=  4  min USD 176
+  IGR  Puerto Iguazú            ida y vuelta  n=  4  min USD 175
   SLA  Salta                    ida y vuelta  n=  3  min USD 223
   JUJ  Jujuy                    ida y vuelta  n=  3  min USD 193
   SCL  Santiago de Chile        ida y vuelta  n=  3  min USD 209
-  MAD  Ciudad de Madrid         ida y vuelta  n=  3  min USD 881
+  MAD  Ciudad de Madrid         ida y vuelta  n=  3  min USD 880
   MDZ  Mendoza                  ida y vuelta  n=  2  min USD 168
   USH  Ushuaia                  ida y vuelta  n=  2  min USD 402
   BRC  Bariloche                ida y vuelta  n=  2  min USD 364
   LIM  Lima                     ida y vuelta  n=  2  min USD 533
-  PTY  Ciudad de Panamá         ida y vuelta  n=  2  min USD 574
-  MIA  Miami                    ida y vuelta  n=  2  min USD 769
-  PUJ  Punta Cana               ida y vuelta  n=  2  min USD 586
+  PTY  Ciudad de Panamá         ida y vuelta  n=  2  min USD 573
+  PUJ  Punta Cana               ida y vuelta  n=  2  min USD 585
   POA  Puerto Alegre            ida y vuelta  n=  1  min USD 408
+  MIA  Miami                    ida y vuelta  n=  1  min USD 857
   SAO  São Paulo                ida y vuelta  n=  1  min USD 378
   MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 208
   NQN  Neuquén                  ida y vuelta  n=  1  min USD 282
   MVD  Montevideo               ida y vuelta  n=  1  min USD 286
   PDP  Punta del Este           ida y vuelta  n=  1  min USD 321
   REL  Trelew                   ida y vuelta  n=  1  min USD 442
-  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 807
   AUA  Oranjestad               ida y vuelta  n=  1  min USD 890
   AMS  Ámsterdam                ida y vuelta  n=  1  min USD 1,302
+  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 1,359
   REC  Recife                   ida y vuelta  n=  1  min USD 511
-  BUE  Buenos Aires             solo ida      n= 13  min USD 35
-  FLN  Florianópolis            solo ida      n=  6  min USD 190
+  BUE  Buenos Aires             solo ida      n= 14  min USD 35
   RIO  Río de Janeiro           solo ida      n=  5  min USD 199
+  FLN  Florianópolis            solo ida      n=  4  min USD 190
   SCL  Santiago de Chile        solo ida      n=  3  min USD 116
-  MVD  Montevideo               solo ida      n=  2  min USD 160
   RGA  Río Grande               solo ida      n=  2  min USD 157
   LIM  Lima                     solo ida      n=  2  min USD 235
   ROS  Rosario                  solo ida      n=  1  min USD 98
-  USH  Ushuaia                  solo ida      n=  1  min USD 113
-  ASU  Asunción                 solo ida      n=  1  min USD 161
+  SFN  Santa Fe                 solo ida      n=  1  min USD 99
   BHI  Bahía Blanca             solo ida      n=  1  min USD 171
+  MVD  Montevideo               solo ida      n=  1  min USD 186
   UAQ  San Juan                 solo ida      n=  1  min USD 108
   PMC  Puerto Montt             solo ida      n=  1  min USD 256
   MDZ  Mendoza                  solo ida      n=  1  min USD 88
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 539
 
-Rutas nuevas: COR-UAQ-IDA
+Rutas nuevas: COR-SFN-IDA
 
-Listo: 15 requests, 0 errores — 106 precios nuevos guardados
+Listo: 15 requests, 0 errores — 3 precios nuevos guardados
