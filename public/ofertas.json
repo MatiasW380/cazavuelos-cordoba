@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:04:47+00:00",
+ "actualizado": "2026-12-22T23:09:03+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -449,13 +449,25 @@
    "destino": "Aruba",
    "region": "caribe",
    "tipo": "ida_vuelta",
-   "precio_actual": 630.0,
+   "precio_actual": 629.0,
    "fecha_salida": "2027-05-20",
    "fecha_retorno": "2027-05-27",
    "aerolinea": null,
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR2005AUA27051?locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "San José",
+   "region": "centroamerica",
+   "tipo": "ida_vuelta",
+   "precio_actual": 739.0,
+   "fecha_salida": "2027-03-15",
+   "fecha_retorno": "2027-03-29",
+   "aerolinea": null,
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR1503SJO29031?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Miami",
@@ -494,6 +506,18 @@
    "url": "https://www.aviasales.com/search/COR2304AMS06061?locale=es&currency=usd&marker=784835.web"
   },
   {
+   "destino": "Milán",
+   "region": "europa",
+   "tipo": "ida_vuelta",
+   "precio_actual": 1290.0,
+   "fecha_salida": "2027-04-24",
+   "fecha_retorno": "2027-06-10",
+   "aerolinea": null,
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR2404MIL10061?locale=es&currency=usd&marker=784835.web"
+  },
+  {
    "destino": "Fort Lauderdale",
    "region": "norteamerica",
    "tipo": "ida_vuelta",
@@ -504,6 +528,18 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR0602FLL20021?locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "Roma",
+   "region": "europa",
+   "tipo": "ida_vuelta",
+   "precio_actual": 1427.0,
+   "fecha_salida": "2027-05-01",
+   "fecha_retorno": "2027-06-10",
+   "aerolinea": null,
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR0105ROM10061?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Caracas",
