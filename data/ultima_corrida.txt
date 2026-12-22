@@ -1,35 +1,35 @@
-Resultados crudos: 200 — únicos con ≤1 escala: 111
+Resultados crudos: 206 — únicos con ≤1 escala: 115
 
-  BUE  Buenos Aires             ida y vuelta  n= 12  min USD 69
-  FLN  Florianópolis            ida y vuelta  n= 10  min USD 329
+  FLN  Florianópolis            ida y vuelta  n= 12  min USD 329
+  BUE  Buenos Aires             ida y vuelta  n= 11  min USD 69
+  MAD  Ciudad de Madrid         ida y vuelta  n=  6  min USD 874
   RIO  Río de Janeiro           ida y vuelta  n=  5  min USD 334
-  MAD  Ciudad de Madrid         ida y vuelta  n=  5  min USD 872
   SLA  Salta                    ida y vuelta  n=  3  min USD 221
   IGR  Puerto Iguazú            ida y vuelta  n=  3  min USD 174
-  JUJ  Jujuy                    ida y vuelta  n=  3  min USD 191
+  JUJ  Jujuy                    ida y vuelta  n=  3  min USD 192
   BRC  Bariloche                ida y vuelta  n=  3  min USD 158
   SCL  Santiago de Chile        ida y vuelta  n=  3  min USD 207
-  MDZ  Mendoza                  ida y vuelta  n=  2  min USD 166
+  MDZ  Mendoza                  ida y vuelta  n=  2  min USD 167
   USH  Ushuaia                  ida y vuelta  n=  2  min USD 402
   LIM  Lima                     ida y vuelta  n=  2  min USD 533
-  PTY  Ciudad de Panamá         ida y vuelta  n=  2  min USD 568
-  PUJ  Punta Cana               ida y vuelta  n=  2  min USD 580
-  CCS  Caracas                  ida y vuelta  n=  1  min USD 1,433
-  POA  Puerto Alegre            ida y vuelta  n=  1  min USD 404
-  MIA  Miami                    ida y vuelta  n=  1  min USD 849
-  MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 202
+  PTY  Ciudad de Panamá         ida y vuelta  n=  2  min USD 569
+  PUJ  Punta Cana               ida y vuelta  n=  2  min USD 581
+  CCS  Caracas                  ida y vuelta  n=  1  min USD 1,436
+  POA  Puerto Alegre            ida y vuelta  n=  1  min USD 405
+  MIA  Miami                    ida y vuelta  n=  1  min USD 850
+  MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 203
   SAO  São Paulo                ida y vuelta  n=  1  min USD 408
+  AUA  Oranjestad               ida y vuelta  n=  1  min USD 630
   NQN  Neuquén                  ida y vuelta  n=  1  min USD 279
-  MVD  Montevideo               ida y vuelta  n=  1  min USD 283
+  MVD  Montevideo               ida y vuelta  n=  1  min USD 284
   PDP  Punta del Este           ida y vuelta  n=  1  min USD 318
-  REL  Trelew                   ida y vuelta  n=  1  min USD 437
-  AUA  Oranjestad               ida y vuelta  n=  1  min USD 882
-  AMS  Ámsterdam                ida y vuelta  n=  1  min USD 1,289
-  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 1,346
-  BUE  Buenos Aires             solo ida      n= 14  min USD 38
-  RIO  Río de Janeiro           solo ida      n=  5  min USD 199
+  REL  Trelew                   ida y vuelta  n=  1  min USD 438
+  AMS  Ámsterdam                ida y vuelta  n=  1  min USD 1,292
+  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 1,349
+  BUE  Buenos Aires             solo ida      n= 15  min USD 38
   SCL  Santiago de Chile        solo ida      n=  4  min USD 116
   FLN  Florianópolis            solo ida      n=  4  min USD 190
+  RIO  Río de Janeiro           solo ida      n=  4  min USD 199
   RGA  Río Grande               solo ida      n=  2  min USD 157
   LIM  Lima                     solo ida      n=  2  min USD 235
   BRC  Bariloche                solo ida      n=  2  min USD 60
@@ -39,7 +39,11 @@ Resultados crudos: 200 — únicos con ≤1 escala: 111
   MVD  Montevideo               solo ida      n=  1  min USD 186
   UAQ  San Juan                 solo ida      n=  1  min USD 108
   PMC  Puerto Montt             solo ida      n=  1  min USD 256
+  CUZ  Cusco                    solo ida      n=  1  min USD 306
   MDZ  Mendoza                  solo ida      n=  1  min USD 88
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 539
+  MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 111 precios nuevos guardados
+Rutas nuevas: COR-CUZ-IDA
+
+Listo: 15 requests, 0 errores — 8 precios nuevos guardados
