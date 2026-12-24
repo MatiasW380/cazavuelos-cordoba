@@ -1,19 +1,19 @@
-Resultados crudos: 206 — únicos con ≤1 escala: 112
+Resultados crudos: 198 — únicos con ≤1 escala: 111
 
   FLN  Florianópolis            ida y vuelta  n= 11  min USD 329
-  BUE  Buenos Aires             ida y vuelta  n=  8  min USD 69
+  BUE  Buenos Aires             ida y vuelta  n=  9  min USD 69
   MAD  Ciudad de Madrid         ida y vuelta  n=  8  min USD 874
   SCL  Santiago de Chile        ida y vuelta  n=  4  min USD 233
-  RIO  Río de Janeiro           ida y vuelta  n=  4  min USD 334
   JUJ  Jujuy                    ida y vuelta  n=  4  min USD 190
+  RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 334
   BRC  Bariloche                ida y vuelta  n=  3  min USD 158
   PUJ  Punta Cana               ida y vuelta  n=  3  min USD 581
-  MDZ  Mendoza                  ida y vuelta  n=  2  min USD 205
+  MDZ  Mendoza                  ida y vuelta  n=  2  min USD 248
   USH  Ushuaia                  ida y vuelta  n=  2  min USD 402
   IGR  Puerto Iguazú            ida y vuelta  n=  2  min USD 238
   MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 200
   LIM  Lima                     ida y vuelta  n=  2  min USD 533
-  CCS  Caracas                  ida y vuelta  n=  1  min USD 1,435
+  CCS  Caracas                  ida y vuelta  n=  1  min USD 1,436
   SLA  Salta                    ida y vuelta  n=  1  min USD 239
   POA  Puerto Alegre            ida y vuelta  n=  1  min USD 405
   MIA  Miami                    ida y vuelta  n=  1  min USD 850
@@ -24,10 +24,9 @@ Resultados crudos: 206 — únicos con ≤1 escala: 112
   AUA  Oranjestad               ida y vuelta  n=  1  min USD 630
   ROM  Roma                     ida y vuelta  n=  1  min USD 1,429
   MVD  Montevideo               ida y vuelta  n=  1  min USD 284
-  PMY  Puerto Madryn            ida y vuelta  n=  1  min USD 286
-  NQN  Neuquén                  ida y vuelta  n=  1  min USD 345
   PDP  Punta del Este           ida y vuelta  n=  1  min USD 372
   REL  Trelew                   ida y vuelta  n=  1  min USD 455
+  NQN  Neuquén                  ida y vuelta  n=  1  min USD 567
   MCZ  Maceió                   ida y vuelta  n=  1  min USD 697
   CUN  Cancún                   ida y vuelta  n=  1  min USD 815
   CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 846
@@ -48,4 +47,4 @@ Resultados crudos: 206 — únicos con ≤1 escala: 112
   RGA  Río Grande               solo ida      n=  1  min USD 157
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 3 precios nuevos guardados
+Listo: 15 requests, 0 errores — 1 precios nuevos guardados

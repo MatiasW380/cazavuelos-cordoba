@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-24T13:55:40+00:00",
+ "generado": "2026-12-24T22:57:40+00:00",
  "estado": {
-  "ultima_corrida": "2026-12-24T13:55:40+00:00",
+  "ultima_corrida": "2026-12-24T22:57:39+00:00",
   "requests": 15,
   "errores": 0,
   "rutas_activas": 139,
   "rutas_con_datos": 137,
-  "precios_en_historial": 9220
+  "precios_en_historial": 9221
  },
  "rutas": [
   {
@@ -63,7 +63,7 @@
    "region": "argentina",
    "tipo": "ida_vuelta",
    "activa": true,
-   "registros_90d": 440,
+   "registros_90d": 441,
    "precio_actual": 69.0,
    "aerolinea": null,
    "escalas": 0,
@@ -71,14 +71,14 @@
    "fecha_retorno": "2027-05-24",
    "url": "https://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.panel",
    "url_web": "https://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.web",
-   "promedio_90d": 119.32,
+   "promedio_90d": 119.34,
    "minimo_90d": 49.0,
    "promedio_previo": 119.84,
    "registros_previos": 432,
    "descuento_pct": 42.4,
    "oferta": "normal",
    "url_x": "https://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.x",
-   "ultima_actualizacion": "2026-12-24T13:55:31+00:00",
+   "ultima_actualizacion": "2026-12-24T22:57:30+00:00",
    "texto_x": "🔥 OFERTA desde Córdoba\n✈️ Córdoba → Buenos Aires\n💵 USD 69 ida y vuelta · directo\n🗓️ 21 may – 24 may (3 días)\n📉 42% menos que el promedio (USD 120)\n\nhttps://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.x\n\n#VuelosBaratos #Córdoba #BuenosAires",
    "texto_instagram": "🔥 ¡Oferta! Córdoba → Buenos Aires por USD 69 ida y vuelta\n\n🗓️ Salida el 21 de mayo, regreso el 24 de mayo (3 días)\n🛫 Directo\n📉 42% menos que el precio promedio de esta ruta (USD 120)\n\nLos precios de los pasajes cambian rápido: confirmalo antes de comprar.\n🔗 Link en la bio → cazavuelos-cordoba.vercel.app\n\n#VuelosBaratos #VuelosDesdeCordoba #CordobaVuela #OfertasDeVuelos #ViajesDesdeCordoba #BuenosAires"
   },
@@ -240,14 +240,14 @@
    "fecha_retorno": "2026-12-27",
    "url": "https://www.aviasales.com/search/COR2412MDZ27121?locale=es&currency=usd&marker=784835.panel",
    "url_web": "https://www.aviasales.com/search/COR2412MDZ27121?locale=es&currency=usd&marker=784835.web",
-   "promedio_90d": 189.17,
+   "promedio_90d": 189.16,
    "minimo_90d": 113.0,
    "promedio_previo": 188.78,
    "registros_previos": 193,
    "descuento_pct": -8.6,
    "oferta": null,
    "url_x": "https://www.aviasales.com/search/COR2412MDZ27121?locale=es&currency=usd&marker=784835.x",
-   "ultima_actualizacion": "2026-12-24T13:55:31+00:00",
+   "ultima_actualizacion": "2026-12-24T22:57:30+00:00",
    "texto_x": "✈️ Córdoba → Mendoza\n💵 USD 205 ida y vuelta · directo\n🗓️ 24 dic – 27 dic (3 días)\n\nhttps://www.aviasales.com/search/COR2412MDZ27121?locale=es&currency=usd&marker=784835.x\n\n#VuelosBaratos #Córdoba #Mendoza",
    "texto_instagram": "✈️ Córdoba → Mendoza por USD 205 ida y vuelta\n\n🗓️ Salida el 24 de diciembre, regreso el 27 de diciembre (3 días)\n🛫 Directo\n\nLos precios de los pasajes cambian rápido: confirmalo antes de comprar.\n🔗 Link en la bio → cazavuelos-cordoba.vercel.app\n\n#VuelosBaratos #VuelosDesdeCordoba #CordobaVuela #OfertasDeVuelos #ViajesDesdeCordoba #Mendoza"
   },
