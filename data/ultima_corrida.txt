@@ -1,7 +1,7 @@
-Resultados crudos: 211 — únicos con ≤1 escala: 116
+Resultados crudos: 206 — únicos con ≤1 escala: 111
 
-  FLN  Florianópolis            ida y vuelta  n= 12  min USD 332
-  BUE  Buenos Aires             ida y vuelta  n=  9  min USD 70
+  FLN  Florianópolis            ida y vuelta  n= 11  min USD 332
+  BUE  Buenos Aires             ida y vuelta  n=  8  min USD 70
   MAD  Ciudad de Madrid         ida y vuelta  n=  8  min USD 881
   RIO  Río de Janeiro           ida y vuelta  n=  4  min USD 334
   JUJ  Jujuy                    ida y vuelta  n=  4  min USD 192
@@ -10,12 +10,12 @@ Resultados crudos: 211 — únicos con ≤1 escala: 116
   PUJ  Punta Cana               ida y vuelta  n=  3  min USD 586
   MDZ  Mendoza                  ida y vuelta  n=  2  min USD 207
   USH  Ushuaia                  ida y vuelta  n=  2  min USD 402
-  SLA  Salta                    ida y vuelta  n=  2  min USD 241
   IGR  Puerto Iguazú            ida y vuelta  n=  2  min USD 240
   AUA  Oranjestad               ida y vuelta  n=  2  min USD 635
   MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 201
   LIM  Lima                     ida y vuelta  n=  2  min USD 533
   CCS  Caracas                  ida y vuelta  n=  1  min USD 1,447
+  SLA  Salta                    ida y vuelta  n=  1  min USD 241
   POA  Puerto Alegre            ida y vuelta  n=  1  min USD 408
   MIA  Miami                    ida y vuelta  n=  1  min USD 857
   SJO  San José                 ida y vuelta  n=  1  min USD 746
@@ -33,20 +33,20 @@ Resultados crudos: 211 — únicos con ≤1 escala: 116
   CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 853
   AMS  Ámsterdam                ida y vuelta  n=  1  min USD 1,302
   FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 1,359
-  BUE  Buenos Aires             solo ida      n= 11  min USD 39
-  SCL  Santiago de Chile        solo ida      n=  6  min USD 116
+  BUE  Buenos Aires             solo ida      n= 12  min USD 39
+  SCL  Santiago de Chile        solo ida      n=  5  min USD 113
   FLN  Florianópolis            solo ida      n=  3  min USD 190
-  SAO  São Paulo                solo ida      n=  3  min USD 242
-  RIO  Río de Janeiro           solo ida      n=  3  min USD 199
   LIM  Lima                     solo ida      n=  2  min USD 235
+  RIO  Río de Janeiro           solo ida      n=  2  min USD 199
   BRC  Bariloche                solo ida      n=  2  min USD 60
+  SAO  São Paulo                solo ida      n=  2  min USD 242
   ROS  Rosario                  solo ida      n=  1  min USD 98
   SFN  Santa Fe                 solo ida      n=  1  min USD 99
-  MVD  Montevideo               solo ida      n=  1  min USD 186
-  ASU  Asunción                 solo ida      n=  1  min USD 390
+  TUC  TUC                      solo ida      n=  1  min USD 125
+  IGR  Puerto Iguazú            solo ida      n=  1  min USD 247
   UAQ  San Juan                 solo ida      n=  1  min USD 108
   CUZ  Cusco                    solo ida      n=  1  min USD 306
   RGA  Río Grande               solo ida      n=  1  min USD 157
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 13 precios nuevos guardados
+Listo: 15 requests, 0 errores — 111 precios nuevos guardados
