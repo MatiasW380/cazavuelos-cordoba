@@ -1,11 +1,11 @@
-Resultados crudos: 173 — únicos con ≤1 escala: 92
+Resultados crudos: 173 — únicos con ≤1 escala: 91
 
   BUE  Buenos Aires             ida y vuelta  n=  9  min USD 69
-  FLN  Florianópolis            ida y vuelta  n=  8  min USD 328
   MAD  Ciudad de Madrid         ida y vuelta  n=  8  min USD 871
+  FLN  Florianópolis            ida y vuelta  n=  7  min USD 328
+  SCL  Santiago de Chile        ida y vuelta  n=  3  min USD 239
   RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 334
   JUJ  Jujuy                    ida y vuelta  n=  3  min USD 190
-  SCL  Santiago de Chile        ida y vuelta  n=  2  min USD 239
   USH  Ushuaia                  ida y vuelta  n=  2  min USD 402
   BRC  Bariloche                ida y vuelta  n=  2  min USD 157
   MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 199
@@ -27,8 +27,8 @@ Resultados crudos: 173 — únicos con ≤1 escala: 92
   CUN  Cancún                   ida y vuelta  n=  1  min USD 813
   AMS  Ámsterdam                ida y vuelta  n=  1  min USD 1,288
   LIM  Lima                     ida y vuelta  n=  1  min USD 533
-  BUE  Buenos Aires             solo ida      n= 12  min USD 40
-  SCL  Santiago de Chile        solo ida      n=  5  min USD 113
+  BUE  Buenos Aires             solo ida      n= 11  min USD 40
+  SCL  Santiago de Chile        solo ida      n=  4  min USD 113
   FLN  Florianópolis            solo ida      n=  3  min USD 190
   RIO  Río de Janeiro           solo ida      n=  2  min USD 199
   BRC  Bariloche                solo ida      n=  2  min USD 60
@@ -39,7 +39,8 @@ Resultados crudos: 173 — únicos con ≤1 escala: 92
   UAQ  San Juan                 solo ida      n=  1  min USD 108
   CUZ  Cusco                    solo ida      n=  1  min USD 306
   LIM  Lima                     solo ida      n=  1  min USD 235
+  ASU  Asunción                 solo ida      n=  1  min USD 141
   RGA  Río Grande               solo ida      n=  1  min USD 280
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 1 precios nuevos guardados
+Listo: 15 requests, 0 errores — 2 precios nuevos guardados

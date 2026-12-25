@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:50:17+00:00",
+ "actualizado": "2026-12-25T22:57:47+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -96,6 +96,18 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR3012TUC1?t=AR17986206001798837500003615CORAEPTUC_91dad122ecd550af946c995d119c008a_10351&search_date=24122026&expected_price_uuid=01a2a61f-521e-8040-69c6-41c7b1c4286b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YFNaGIdhOnbur3golnnuiA&expected_price_source=share&expected_price_currency=usd&expected_price=125&locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "Asunción",
+   "region": "sudamerica",
+   "tipo": "solo_ida",
+   "precio_actual": 141.0,
+   "fecha_salida": "2027-03-01",
+   "fecha_retorno": null,
+   "aerolinea": "Aerolíneas Argentinas",
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR0103ASU1?t=AR18039378001803976500000645CORAEPASU_63b944a8a8085b2cda75544e05f78514_11579&search_date=25122026&expected_price_uuid=01a2add6-b72a-8031-2163-4de79ca20520&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CrJGOV6POtdt_ja6t9Lypw&expected_price_source=share&expected_price_currency=usd&expected_price=141&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Bariloche",
