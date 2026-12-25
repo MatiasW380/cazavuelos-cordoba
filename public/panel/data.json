@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-25T06:03:26+00:00",
+ "generado": "2026-12-25T13:50:17+00:00",
  "estado": {
-  "ultima_corrida": "2026-12-25T06:03:26+00:00",
+  "ultima_corrida": "2026-12-25T13:50:17+00:00",
   "requests": 15,
   "errores": 0,
   "rutas_activas": 139,
   "rutas_con_datos": 137,
-  "precios_en_historial": 9320
+  "precios_en_historial": 9321
  },
  "rutas": [
   {
@@ -63,7 +63,7 @@
    "region": "argentina",
    "tipo": "ida_vuelta",
    "activa": true,
-   "registros_90d": 449,
+   "registros_90d": 450,
    "precio_actual": 69.0,
    "aerolinea": null,
    "escalas": 0,
@@ -71,14 +71,14 @@
    "fecha_retorno": "2027-05-24",
    "url": "https://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.panel",
    "url_web": "https://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.web",
-   "promedio_90d": 118.95,
+   "promedio_90d": 119.01,
    "minimo_90d": 49.0,
    "promedio_previo": 119.34,
    "registros_previos": 441,
    "descuento_pct": 42.2,
    "oferta": "normal",
    "url_x": "https://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.x",
-   "ultima_actualizacion": "2026-12-25T06:03:14+00:00",
+   "ultima_actualizacion": "2026-12-25T13:50:08+00:00",
    "texto_x": "🔥 OFERTA desde Córdoba\n✈️ Córdoba → Buenos Aires\n💵 USD 69 ida y vuelta · directo\n🗓️ 21 may – 24 may (3 días)\n📉 42% menos que el promedio (USD 119)\n\nhttps://www.aviasales.com/search/COR2105BUE24051?locale=es&currency=usd&marker=784835.x\n\n#VuelosBaratos #Córdoba #BuenosAires",
    "texto_instagram": "🔥 ¡Oferta! Córdoba → Buenos Aires por USD 69 ida y vuelta\n\n🗓️ Salida el 21 de mayo, regreso el 24 de mayo (3 días)\n🛫 Directo\n📉 42% menos que el precio promedio de esta ruta (USD 119)\n\nLos precios de los pasajes cambian rápido: confirmalo antes de comprar.\n🔗 Link en la bio → cazavuelos-cordoba.vercel.app\n\n#VuelosBaratos #VuelosDesdeCordoba #CordobaVuela #OfertasDeVuelos #ViajesDesdeCordoba #BuenosAires"
   },
@@ -620,14 +620,14 @@
    "fecha_retorno": "2027-03-18",
    "url": "https://www.aviasales.com/search/COR0403PUJ18031?locale=es&currency=usd&marker=784835.panel",
    "url_web": "https://www.aviasales.com/search/COR0403PUJ18031?locale=es&currency=usd&marker=784835.web",
-   "promedio_90d": 776.5,
+   "promedio_90d": 776.47,
    "minimo_90d": 579.0,
    "promedio_previo": 777.0,
    "registros_previos": 254,
    "descuento_pct": 25.5,
    "oferta": "minimo",
    "url_x": "https://www.aviasales.com/search/COR0403PUJ18031?locale=es&currency=usd&marker=784835.x",
-   "ultima_actualizacion": "2026-12-25T06:03:14+00:00",
+   "ultima_actualizacion": "2026-12-25T13:50:08+00:00",
    "texto_x": "🔥 OFERTA desde Córdoba\n✈️ Córdoba → Punta Cana\n💵 USD 579 ida y vuelta · 1 escala\n🗓️ 4 mar – 18 mar (14 días)\n📉 26% menos que el promedio (USD 777)\n\nhttps://www.aviasales.com/search/COR0403PUJ18031?locale=es&currency=usd&marker=784835.x\n\n#VuelosBaratos #Córdoba #PuntaCana",
    "texto_instagram": "🔥 ¡Oferta! Córdoba → Punta Cana por USD 579 ida y vuelta\n\n🗓️ Salida el 4 de marzo, regreso el 18 de marzo (14 días)\n🛫 1 escala\n📉 26% menos que el precio promedio de esta ruta (USD 777)\n\nLos precios de los pasajes cambian rápido: confirmalo antes de comprar.\n🔗 Link en la bio → cazavuelos-cordoba.vercel.app\n\n#VuelosBaratos #VuelosDesdeCordoba #CordobaVuela #OfertasDeVuelos #ViajesDesdeCordoba #PuntaCana"
   },

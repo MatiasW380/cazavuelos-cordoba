@@ -1,17 +1,17 @@
-Resultados crudos: 179 — únicos con ≤1 escala: 99
+Resultados crudos: 173 — únicos con ≤1 escala: 92
 
-  FLN  Florianópolis            ida y vuelta  n= 11  min USD 328
-  BUE  Buenos Aires             ida y vuelta  n=  8  min USD 69
+  BUE  Buenos Aires             ida y vuelta  n=  9  min USD 69
+  FLN  Florianópolis            ida y vuelta  n=  8  min USD 328
   MAD  Ciudad de Madrid         ida y vuelta  n=  8  min USD 871
-  JUJ  Jujuy                    ida y vuelta  n=  4  min USD 190
   RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 334
-  BRC  Bariloche                ida y vuelta  n=  3  min USD 157
-  PUJ  Punta Cana               ida y vuelta  n=  3  min USD 579
+  JUJ  Jujuy                    ida y vuelta  n=  3  min USD 190
   SCL  Santiago de Chile        ida y vuelta  n=  2  min USD 239
   USH  Ushuaia                  ida y vuelta  n=  2  min USD 402
-  IGR  Puerto Iguazú            ida y vuelta  n=  2  min USD 237
+  BRC  Bariloche                ida y vuelta  n=  2  min USD 157
   MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 199
+  PUJ  Punta Cana               ida y vuelta  n=  2  min USD 693
   CCS  Caracas                  ida y vuelta  n=  1  min USD 1,432
+  CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 844
   SLA  Salta                    ida y vuelta  n=  1  min USD 238
   MDZ  Mendoza                  ida y vuelta  n=  1  min USD 247
   POA  Puerto Alegre            ida y vuelta  n=  1  min USD 404
@@ -20,14 +20,14 @@ Resultados crudos: 179 — únicos con ≤1 escala: 99
   MIL  Milán                    ida y vuelta  n=  1  min USD 1,289
   AUA  Oranjestad               ida y vuelta  n=  1  min USD 628
   ROM  Roma                     ida y vuelta  n=  1  min USD 1,425
+  IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 237
   MVD  Montevideo               ida y vuelta  n=  1  min USD 283
   PDP  Punta del Este           ida y vuelta  n=  1  min USD 371
   MCZ  Maceió                   ida y vuelta  n=  1  min USD 696
   CUN  Cancún                   ida y vuelta  n=  1  min USD 813
-  CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 844
   AMS  Ámsterdam                ida y vuelta  n=  1  min USD 1,288
   LIM  Lima                     ida y vuelta  n=  1  min USD 533
-  BUE  Buenos Aires             solo ida      n= 13  min USD 39
+  BUE  Buenos Aires             solo ida      n= 12  min USD 40
   SCL  Santiago de Chile        solo ida      n=  5  min USD 113
   FLN  Florianópolis            solo ida      n=  3  min USD 190
   RIO  Río de Janeiro           solo ida      n=  2  min USD 199
@@ -42,4 +42,4 @@ Resultados crudos: 179 — únicos con ≤1 escala: 99
   RGA  Río Grande               solo ida      n=  1  min USD 280
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 99 precios nuevos guardados
+Listo: 15 requests, 0 errores — 1 precios nuevos guardados
