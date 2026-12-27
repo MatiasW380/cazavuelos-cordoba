@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:20:49+00:00",
+ "actualizado": "2026-12-27T22:18:11+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -72,6 +72,18 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR3112SFN1?t=AR17987106001798793700001385CORAEPSFN_871f57ac4288973c5f0927ec76809780_8279&search_date=21122026&expected_price_uuid=01a29737-49ba-8030-e794-8d4d51f6431f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sqGLEt7eON9AQ7s8_-aTwg&expected_price_source=share&expected_price_currency=usd&expected_price=99&locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "Jujuy",
+   "region": "argentina",
+   "tipo": "solo_ida",
+   "precio_actual": 102.0,
+   "fecha_salida": "2027-01-27",
+   "fecha_retorno": null,
+   "aerolinea": "Euroairlines",
+   "escalas": 0,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR2701JUJ1?t=Q418010647001801070100000090CORJUJ_70fd1a706204cf3b4f7fe1d4eb9be53f_8367&search_date=27122026&expected_price_uuid=01a2b7c3-0397-8030-efee-3b6487f4eb55&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JZMFtRTCdRGJhdKg9Xm8Ww&expected_price_source=share&expected_price_currency=usd&expected_price=102&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "San Juan",
@@ -254,6 +266,18 @@
    "url": "https://www.aviasales.com/search/COR1501PMC1?t=JA18000423001800097500000920CORSCLPMC_8590893b356d961108f9c7326707c439_20341&search_date=27122026&expected_price_uuid=01a2b628-355e-8030-adc2-23b6a6cafa62&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2SxizhWMKFzbSxPTDo1maQ&expected_price_source=share&expected_price_currency=usd&expected_price=249&locale=es&currency=usd&marker=784835.web"
   },
   {
+   "destino": "TUC",
+   "region": "argentina",
+   "tipo": "solo_ida",
+   "precio_actual": 254.0,
+   "fecha_salida": "2026-12-29",
+   "fecha_retorno": null,
+   "aerolinea": "Aerolíneas Argentinas",
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR2912TUC1?t=AR17985702001798628700000975COREZETUC_ae11e2aea6fab6e31c4b52a5af12478b_21033&search_date=24122026&expected_price_uuid=01a2a61e-e2a4-8040-62c3-ccc721909682&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nrkr2OOCGJYVjhuNX33iuQ&expected_price_source=share&expected_price_currency=usd&expected_price=254&locale=es&currency=usd&marker=784835.web"
+  },
+  {
    "destino": "Lima",
    "region": "sudamerica",
    "tipo": "solo_ida",
@@ -408,6 +432,18 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR1301GUA1?t=CM17998219801799916120001749CORPTYGUA_950a238b1762f1d734aa5fa9f25820ca_45440&search_date=27122026&expected_price_uuid=01a2b58a-672d-8040-696b-b12121fbd21a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LbU-A81KCYN2O88q4nMpOw&expected_price_source=share&expected_price_currency=usd&expected_price=556&locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "El Calafate",
+   "region": "argentina",
+   "tipo": "ida_vuelta",
+   "precio_actual": 577.0,
+   "fecha_salida": "2027-01-28",
+   "fecha_retorno": "2027-02-05",
+   "aerolinea": "Aerolíneas Argentinas",
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR2801FTE05021?locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Aruba",
