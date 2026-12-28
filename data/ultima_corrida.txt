@@ -1,25 +1,23 @@
-Resultados crudos: 169 — únicos con ≤1 escala: 91
+Resultados crudos: 162 — únicos con ≤1 escala: 84
 
-  FLN  Florianópolis            ida y vuelta  n=  7  min USD 332
-  MAD  Ciudad de Madrid         ida y vuelta  n=  7  min USD 981
+  FLN  Florianópolis            ida y vuelta  n=  6  min USD 354
+  MAD  Ciudad de Madrid         ida y vuelta  n=  6  min USD 981
   SCL  Santiago de Chile        ida y vuelta  n=  4  min USD 242
-  BUE  Buenos Aires             ida y vuelta  n=  4  min USD 70
   PUJ  Punta Cana               ida y vuelta  n=  4  min USD 673
   USH  Ushuaia                  ida y vuelta  n=  3  min USD 432
+  SLA  Salta                    ida y vuelta  n=  2  min USD 274
+  BUE  Buenos Aires             ida y vuelta  n=  2  min USD 81
   JUJ  Jujuy                    ida y vuelta  n=  2  min USD 192
-  MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 201
   NQN  Neuquén                  ida y vuelta  n=  2  min USD 172
   RIO  Río de Janeiro           ida y vuelta  n=  1  min USD 513
-  CCS  Caracas                  ida y vuelta  n=  1  min USD 1,447
+  MDQ  Mar del Plata            ida y vuelta  n=  1  min USD 201
   CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 853
   BRC  Bariloche                ida y vuelta  n=  1  min USD 159
   SJO  San José                 ida y vuelta  n=  1  min USD 746
   IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 142
-  SAO  São Paulo                ida y vuelta  n=  1  min USD 412
   MIL  Milán                    ida y vuelta  n=  1  min USD 1,302
   AUA  Oranjestad               ida y vuelta  n=  1  min USD 635
   ROM  Roma                     ida y vuelta  n=  1  min USD 1,441
-  SLA  Salta                    ida y vuelta  n=  1  min USD 274
   MDZ  Mendoza                  ida y vuelta  n=  1  min USD 296
   PDP  Punta del Este           ida y vuelta  n=  1  min USD 375
   MCZ  Maceió                   ida y vuelta  n=  1  min USD 703
@@ -28,14 +26,12 @@ Resultados crudos: 169 — únicos con ≤1 escala: 91
   REC  Recife                   ida y vuelta  n=  1  min USD 572
   BUE  Buenos Aires             solo ida      n= 10  min USD 40
   SCL  Santiago de Chile        solo ida      n=  5  min USD 113
-  FLN  Florianópolis            solo ida      n=  4  min USD 196
-  BRC  Bariloche                solo ida      n=  2  min USD 60
-  SAO  São Paulo                solo ida      n=  2  min USD 242
+  FLN  Florianópolis            solo ida      n=  5  min USD 196
+  TUC  TUC                      solo ida      n=  2  min USD 105
   PUJ  Punta Cana               solo ida      n=  2  min USD 336
-  SFN  Santa Fe                 solo ida      n=  1  min USD 99
-  TUC  TUC                      solo ida      n=  1  min USD 254
   ROS  Rosario                  solo ida      n=  1  min USD 82
   JUJ  Jujuy                    solo ida      n=  1  min USD 102
+  RES  Resistencia              solo ida      n=  1  min USD 137
   MVD  Montevideo               solo ida      n=  1  min USD 145
   USH  Ushuaia                  solo ida      n=  1  min USD 211
   PMC  Puerto Montt             solo ida      n=  1  min USD 249
@@ -43,8 +39,11 @@ Resultados crudos: 169 — únicos con ≤1 escala: 91
   SLA  Salta                    solo ida      n=  1  min USD 103
   RIO  Río de Janeiro           solo ida      n=  1  min USD 199
   CUN  Cancún                   solo ida      n=  1  min USD 355
+  BRC  Bariloche                solo ida      n=  1  min USD 60
   RGA  Río Grande               solo ida      n=  1  min USD 172
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 726
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 91 precios nuevos guardados
+Rutas nuevas: COR-RES-IDA
+
+Listo: 15 requests, 0 errores — 5 precios nuevos guardados

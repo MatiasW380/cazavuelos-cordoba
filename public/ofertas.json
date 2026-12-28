@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:39:38+00:00",
+ "actualizado": "2026-12-28T22:30:06+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -98,6 +98,18 @@
    "url": "https://www.aviasales.com/search/COR0102SLA1?t=AR18015009001801506000000085CORSLA_c5cd003882317b728ddceea1c76cd869_8443&search_date=28122026&expected_price_uuid=01a2ba5f-d701-8040-2ae1-177f102e4f90&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R5VhT7Fzxktu2z5Qsuc2TQ&expected_price_source=share&expected_price_currency=usd&expected_price=103&locale=es&currency=usd&marker=784835.web"
   },
   {
+   "destino": "TUC",
+   "region": "argentina",
+   "tipo": "solo_ida",
+   "precio_actual": 105.0,
+   "fecha_salida": "2026-12-31",
+   "fecha_retorno": null,
+   "aerolinea": "Aerolíneas Argentinas",
+   "escalas": 1,
+   "oferta": "normal",
+   "url": "https://www.aviasales.com/search/COR3112TUC1?t=AR17987412001798837500001605CORAEPTUC_578d4319615d33fd1e0bce12f2db9066_8678&search_date=24122026&expected_price_uuid=01a2a61f-aa1b-8040-a773-ebcc426e7984&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gaCtZxrOn4RYaqHw-BdvQw&expected_price_source=share&expected_price_currency=usd&expected_price=105&locale=es&currency=usd&marker=784835.web"
+  },
+  {
    "destino": "Santiago de Chile",
    "region": "sudamerica",
    "tipo": "solo_ida",
@@ -108,6 +120,18 @@
    "escalas": 1,
    "oferta": "normal",
    "url": "https://www.aviasales.com/search/COR0202SCL1?t=JA18015564601801617120001011CORAEPSCL_bc1ed4ab20a49e3ca73adc6eeb2fae7c_9356&search_date=24122026&expected_price_uuid=01a2a6e0-f46b-8030-a24d-74dacf6274d7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MrMZdEup10AJlXGjN62erg&expected_price_source=share&expected_price_currency=usd&expected_price=113&locale=es&currency=usd&marker=784835.web"
+  },
+  {
+   "destino": "Resistencia",
+   "region": "argentina",
+   "tipo": "solo_ida",
+   "precio_actual": 137.0,
+   "fecha_salida": "2027-01-05",
+   "fecha_retorno": null,
+   "aerolinea": "JetSMART",
+   "escalas": 1,
+   "oferta": null,
+   "url": "https://www.aviasales.com/search/COR0501RES1?t=JA17991935401799273580001334CORAEPRES_51f020dd3ef51d3dae8b6d56b4aff8a2_11233&search_date=28122026&expected_price_uuid=01a2be43-bfb2-8040-6865-127e2faa4cae&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HwTN_4IhzADkoQT7eOLPdQ&expected_price_source=share&expected_price_currency=usd&expected_price=137&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Iguazú",
@@ -264,18 +288,6 @@
    "escalas": 1,
    "oferta": null,
    "url": "https://www.aviasales.com/search/COR1501PMC1?t=JA18000423001800097500000920CORSCLPMC_8590893b356d961108f9c7326707c439_20341&search_date=27122026&expected_price_uuid=01a2b628-355e-8030-adc2-23b6a6cafa62&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2SxizhWMKFzbSxPTDo1maQ&expected_price_source=share&expected_price_currency=usd&expected_price=249&locale=es&currency=usd&marker=784835.web"
-  },
-  {
-   "destino": "TUC",
-   "region": "argentina",
-   "tipo": "solo_ida",
-   "precio_actual": 254.0,
-   "fecha_salida": "2026-12-29",
-   "fecha_retorno": null,
-   "aerolinea": "Aerolíneas Argentinas",
-   "escalas": 1,
-   "oferta": null,
-   "url": "https://www.aviasales.com/search/COR2912TUC1?t=AR17985702001798628700000975COREZETUC_ae11e2aea6fab6e31c4b52a5af12478b_21033&search_date=24122026&expected_price_uuid=01a2a61e-e2a4-8040-62c3-ccc721909682&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nrkr2OOCGJYVjhuNX33iuQ&expected_price_source=share&expected_price_currency=usd&expected_price=254&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Salta",
