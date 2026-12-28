@@ -1,4 +1,4 @@
-Resultados crudos: 168 — únicos con ≤1 escala: 93
+Resultados crudos: 169 — únicos con ≤1 escala: 91
 
   FLN  Florianópolis            ida y vuelta  n=  7  min USD 332
   MAD  Ciudad de Madrid         ida y vuelta  n=  7  min USD 981
@@ -6,12 +6,13 @@ Resultados crudos: 168 — únicos con ≤1 escala: 93
   BUE  Buenos Aires             ida y vuelta  n=  4  min USD 70
   PUJ  Punta Cana               ida y vuelta  n=  4  min USD 673
   USH  Ushuaia                  ida y vuelta  n=  3  min USD 432
-  BRC  Bariloche                ida y vuelta  n=  2  min USD 159
   JUJ  Jujuy                    ida y vuelta  n=  2  min USD 192
   MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 201
   NQN  Neuquén                  ida y vuelta  n=  2  min USD 172
+  RIO  Río de Janeiro           ida y vuelta  n=  1  min USD 513
   CCS  Caracas                  ida y vuelta  n=  1  min USD 1,447
   CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 853
+  BRC  Bariloche                ida y vuelta  n=  1  min USD 159
   SJO  San José                 ida y vuelta  n=  1  min USD 746
   IGR  Puerto Iguazú            ida y vuelta  n=  1  min USD 142
   SAO  São Paulo                ida y vuelta  n=  1  min USD 412
@@ -24,8 +25,8 @@ Resultados crudos: 168 — únicos con ≤1 escala: 93
   MCZ  Maceió                   ida y vuelta  n=  1  min USD 703
   CUN  Cancún                   ida y vuelta  n=  1  min USD 822
   FTE  El Calafate              ida y vuelta  n=  1  min USD 577
-  RIO  Río de Janeiro           ida y vuelta  n=  1  min USD 334
-  BUE  Buenos Aires             solo ida      n= 11  min USD 40
+  REC  Recife                   ida y vuelta  n=  1  min USD 572
+  BUE  Buenos Aires             solo ida      n= 10  min USD 40
   SCL  Santiago de Chile        solo ida      n=  5  min USD 113
   FLN  Florianópolis            solo ida      n=  4  min USD 196
   BRC  Bariloche                solo ida      n=  2  min USD 60
@@ -35,16 +36,15 @@ Resultados crudos: 168 — únicos con ≤1 escala: 93
   TUC  TUC                      solo ida      n=  1  min USD 254
   ROS  Rosario                  solo ida      n=  1  min USD 82
   JUJ  Jujuy                    solo ida      n=  1  min USD 102
-  UAQ  San Juan                 solo ida      n=  1  min USD 108
   MVD  Montevideo               solo ida      n=  1  min USD 145
   USH  Ushuaia                  solo ida      n=  1  min USD 211
   PMC  Puerto Montt             solo ida      n=  1  min USD 249
   CUZ  Cusco                    solo ida      n=  1  min USD 306
+  SLA  Salta                    solo ida      n=  1  min USD 103
   RIO  Río de Janeiro           solo ida      n=  1  min USD 199
-  LIM  Lima                     solo ida      n=  1  min USD 255
   CUN  Cancún                   solo ida      n=  1  min USD 355
   RGA  Río Grande               solo ida      n=  1  min USD 172
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 726
   MDQ  Mar del Plata            solo ida      n=  1  min USD 93
 
-Listo: 15 requests, 0 errores — 6 precios nuevos guardados
+Listo: 15 requests, 0 errores — 91 precios nuevos guardados
