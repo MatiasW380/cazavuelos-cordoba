@@ -1,45 +1,46 @@
-Resultados crudos: 190 — únicos con ≤1 escala: 108
+Resultados crudos: 186 — únicos con ≤1 escala: 105
 
-  BUE  Buenos Aires             ida y vuelta  n=  8  min USD 81
-  SCL  Santiago de Chile        ida y vuelta  n=  6  min USD 242
-  FLN  Florianópolis            ida y vuelta  n=  6  min USD 344
-  MAD  Ciudad de Madrid         ida y vuelta  n=  6  min USD 981
+  BUE  Buenos Aires             ida y vuelta  n=  7  min USD 81
+  FLN  Florianópolis            ida y vuelta  n=  7  min USD 344
+  SCL  Santiago de Chile        ida y vuelta  n=  6  min USD 251
   USH  Ushuaia                  ida y vuelta  n=  5  min USD 251
-  PUJ  Punta Cana               ida y vuelta  n=  4  min USD 673
+  MAD  Ciudad de Madrid         ida y vuelta  n=  5  min USD 981
   RIO  Río de Janeiro           ida y vuelta  n=  3  min USD 349
-  SLA  Salta                    ida y vuelta  n=  3  min USD 183
   JUJ  Jujuy                    ida y vuelta  n=  3  min USD 192
+  PUJ  Punta Cana               ida y vuelta  n=  3  min USD 673
   MDQ  Mar del Plata            ida y vuelta  n=  2  min USD 201
+  SLA  Salta                    ida y vuelta  n=  2  min USD 183
   ASU  Asunción                 ida y vuelta  n=  2  min USD 264
   NQN  Neuquén                  ida y vuelta  n=  2  min USD 172
   IGR  Puerto Iguazú            ida y vuelta  n=  2  min USD 142
+  REL  Trelew                   ida y vuelta  n=  1  min USD 312
   BRC  Bariloche                ida y vuelta  n=  1  min USD 112
-  SJO  San José                 ida y vuelta  n=  1  min USD 746
   MIA  Miami                    ida y vuelta  n=  1  min USD 688
-  MDZ  Mendoza                  ida y vuelta  n=  1  min USD 295
+  MDZ  Mendoza                  ida y vuelta  n=  1  min USD 296
   PDP  Punta del Este           ida y vuelta  n=  1  min USD 375
   LIM  Lima                     ida y vuelta  n=  1  min USD 545
   AUA  Oranjestad               ida y vuelta  n=  1  min USD 661
   MCZ  Maceió                   ida y vuelta  n=  1  min USD 703
   CUN  Cancún                   ida y vuelta  n=  1  min USD 742
-  CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 852
-  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 937
+  CPC  San Martin DeLos Andes   ida y vuelta  n=  1  min USD 853
+  SJO  San José                 ida y vuelta  n=  1  min USD 863
+  FLL  Fort Lauderdale          ida y vuelta  n=  1  min USD 938
   CWB  CWB                      ida y vuelta  n=  1  min USD 711
   FTE  El Calafate              ida y vuelta  n=  1  min USD 577
   REC  Recife                   ida y vuelta  n=  1  min USD 572
   BUE  Buenos Aires             solo ida      n= 14  min USD 41
   FLN  Florianópolis            solo ida      n=  5  min USD 189
-  SCL  Santiago de Chile        solo ida      n=  3  min USD 128
+  SCL  Santiago de Chile        solo ida      n=  2  min USD 128
   BRC  Bariloche                solo ida      n=  2  min USD 57
-  CPC  San Martin DeLos Andes   solo ida      n=  2  min USD 152
+  CPC  San Martin DeLos Andes   solo ida      n=  2  min USD 204
   PUJ  Punta Cana               solo ida      n=  2  min USD 336
-  TUC  TUC                      solo ida      n=  1  min USD 254
   ROS  Rosario                  solo ida      n=  1  min USD 82
   JUJ  Jujuy                    solo ida      n=  1  min USD 102
   RES  Resistencia              solo ida      n=  1  min USD 137
   MVD  Montevideo               solo ida      n=  1  min USD 145
   USH  Ushuaia                  solo ida      n=  1  min USD 211
   PMC  Puerto Montt             solo ida      n=  1  min USD 249
+  MDZ  Mendoza                  solo ida      n=  1  min USD 263
   BOG  Bogotá                   solo ida      n=  1  min USD 399
   RIO  Río de Janeiro           solo ida      n=  1  min USD 200
   CUN  Cancún                   solo ida      n=  1  min USD 355
@@ -48,6 +49,4 @@ Resultados crudos: 190 — únicos con ≤1 escala: 108
   MIA  Miami                    solo ida      n=  1  min USD 422
   MAD  Ciudad de Madrid         solo ida      n=  1  min USD 727
 
-Rutas nuevas: COR-CWB
-
-Listo: 15 requests, 0 errores — 36 precios nuevos guardados
+Listo: 15 requests, 0 errores — 105 precios nuevos guardados
