@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:25:15+00:00",
+ "actualizado": "2026-12-31T19:52:28+00:00",
  "vuelos": [
   {
    "destino": "Buenos Aires",
@@ -65,13 +65,13 @@
    "destino": "Iguazú",
    "region": "argentina",
    "tipo": "solo_ida",
-   "precio_actual": 98.0,
-   "fecha_salida": "2027-03-25",
+   "precio_actual": 97.0,
+   "fecha_salida": "2027-02-02",
    "fecha_retorno": null,
    "aerolinea": "JetSMART",
    "escalas": 1,
    "oferta": null,
-   "url": "https://www.aviasales.com/search/COR2503IGR1?t=AR18060120001806051000000650CORAEPIGR_caeeae73296d225a197032854be500ca_8036&search_date=29122026&expected_price_uuid=01a2c32d-5fbf-8040-6e9e-f1b2da2f8dc1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nLIEIJDZbczM7EERVwSI5g&expected_price_source=share&expected_price_currency=usd&expected_price=98&locale=es&currency=usd&marker=784835.web"
+   "url": "https://www.aviasales.com/search/COR0202IGR1?t=JA18016056001801640040000574CORAEPIGR_d6bc8a6878feb6e9fb24ea37fe40dcfc_8139&search_date=31122026&expected_price_uuid=01a2cce3-f727-8040-25e6-164541eda02c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8velGdlqGZf9h5C5ldPMgg&expected_price_source=share&expected_price_currency=usd&expected_price=97&locale=es&currency=usd&marker=784835.web"
   },
   {
    "destino": "Bariloche",
